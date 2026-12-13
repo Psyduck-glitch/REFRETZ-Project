@@ -1,0 +1,1049 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>KrishiCycle</title>
+<meta name="claude:search" content="Agricultural residue marketplace for Nepal. Farmers list leftover rice straw, husk, wheat and maize waste; biofuel plants, pellet makers and brick kilns request supply. Prices in rupees, land in ropani and bigha, with a climate impact dashboard.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: sticky header with tabs and role pill; one centred column of tab views; cards on off-white. Single light theme by request. */
+:root{
+  --forest:#1B4332; --forest-2:#2D6A4F; --amber:#D97706; --amber-ink:#92500A; --amber-soft:#FEF3E2;
+  --bg:#F8FAFC; --card:#FFFFFF; --line:#DCE3E0; --ink:#10231B; --muted:#4B5D55; --soft:#EAF2EE; --bad:#B42318;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Figtree",ui-sans-serif,system-ui,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+h1,h2,h3{font-family:var(--display);line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:1.6rem} h3{font-size:1.12rem}
+p{margin:0}
+.wrap{max-width:1140px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap;padding-block:10px}
+.brand{display:flex;align-items:center;gap:9px;font-family:var(--display);font-weight:800;font-size:1.3rem;color:var(--forest);text-decoration:none}
+nav{display:flex;gap:4px;flex:1}
+nav a{padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);font-weight:600;font-size:.93rem;text-align:center}
+nav a[aria-current="page"]{background:var(--forest);color:#fff}
+nav .short{display:none}
+.role{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--bg);margin-left:auto}
+.role button{border:0;background:none;border-radius:999px;padding:6px 14px;min-height:44px;font:600 .85rem var(--body);color:var(--muted);cursor:pointer}
+.role button[aria-pressed="true"]{background:var(--amber);color:#1C1003}
+@media (max-width:860px){
+  nav{order:3;flex-basis:100%;display:grid;grid-auto-flow:column;grid-auto-columns:1fr}
+  nav a{padding:8px 2px;font-size:.85rem} nav .long{display:none} nav .short{display:inline}
+}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+main{padding-block:20px 48px}
+.view{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:9px;padding:11px 18px;min-height:44px;font:700 .95rem var(--body);cursor:pointer;text-decoration:none}
+.btn-amber{background:var(--amber);color:#1C1003}
+.btn-green{background:var(--forest);color:#fff}
+.btn-line{background:var(--card);color:var(--forest);border-color:var(--forest)}
+.btn-ghost{background:transparent;color:#fff;border-color:#ffffff88}
+.btn-sm{padding:6px 12px;min-height:36px;font-size:.85rem}
+.btn:disabled{opacity:.5;cursor:default}
+.hero{background:var(--forest);color:#fff;border-radius:16px;overflow:hidden;display:grid;grid-template-columns:1.25fr .75fr}
+.hero-text{padding:clamp(22px,4vw,48px);display:flex;flex-direction:column;gap:18px}
+.hero h1{font-size:clamp(2.1rem,5vw,3.5rem);font-weight:800;letter-spacing:-.015em}
+.hero h1 em{font-style:normal;color:#FBBF24}
+.hero p{color:#DCEBE3;max-width:52ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero svg{width:100%;height:100%;min-height:200px;display:block}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.hero svg{height:170px;min-height:0}.cta .btn{width:100%}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.stat .v{font-family:var(--display);font-weight:800;font-size:clamp(1.7rem,3.6vw,2.5rem);color:var(--forest);font-variant-numeric:tabular-nums;line-height:1.15}
+.stat .l{font-weight:700} .stat .s{color:var(--muted);font-size:.85rem}
+@media (max-width:640px){.stats{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--forest);padding-top:12px}
+.steps li b{display:block;font-family:var(--display);font-size:1.05rem}
+.steps li b::before{content:counter(s) ". ";color:var(--amber-ink)}
+.steps li span{color:var(--muted)}
+@media (max-width:700px){.steps{grid-template-columns:1fr}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+@media (max-width:820px){.two{grid-template-columns:1fr}}
+.head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.sub{color:var(--muted)}
+form.grid,.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.full{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:.88rem;min-width:0}
+input,select,textarea{font:500 1rem var(--body);color:var(--ink);background:#fff;border:1px solid #B9C7C0;border-radius:8px;padding:9px 10px;min-height:44px;width:100%;min-width:0}
+.pair{display:grid;grid-template-columns:1fr auto;gap:6px}.pair select{width:auto}
+@media (max-width:480px){form.grid,.fields{grid-template-columns:1fr}}
+.note{font-size:.85rem;color:var(--muted)}
+.earn{background:var(--amber-soft);border:1px solid #F5D9AA;border-radius:10px;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.earn b{font-family:var(--display);font-size:1.5rem;font-variant-numeric:tabular-nums}
+.big{font-family:var(--display);font-weight:800;font-size:1.9rem;color:var(--forest);font-variant-numeric:tabular-nums}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.75rem;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--soft);color:var(--forest)}
+.tag.sample{background:#fff;border:1px dashed #8A9A92;color:var(--muted)}
+.tag.pending{background:var(--amber-soft);color:var(--amber-ink)}
+.tag.accepted{background:var(--soft);color:var(--forest)}
+.tag.delivered{background:var(--forest);color:#fff}
+.tag.declined,.tag.cancelled{background:#FDECEA;color:var(--bad)}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.listings{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.listing{display:flex;flex-direction:column;gap:10px}
+.listing .price{font-family:var(--display);font-weight:800;font-size:1.45rem;font-variant-numeric:tabular-nums}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:0;font-size:.9rem}
+.facts dt{color:var(--muted)} .facts dd{margin:0;text-align:right;font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.listing .btn{margin-top:auto}
+.row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;padding-block:12px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row>div:first-child{min-width:0;flex:1 1 220px;overflow-wrap:anywhere}
+.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.empty{color:var(--muted);border:1px dashed #B9C7C0;border-radius:10px;padding:18px;text-align:center;grid-column:1/-1}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9rem;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+.hbar{display:grid;grid-template-columns:110px 1fr 70px;gap:10px;align-items:center;padding-block:5px;font-size:.9rem}
+.hbar .track{height:18px}
+.hbar .fill{height:100%;background:var(--forest-2);border-radius:0 4px 4px 0;min-width:2px}
+.hbar b{text-align:right;font-variant-numeric:tabular-nums}
+.cols{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;align-items:end;height:210px;border-bottom:1px solid #9FB0A8}
+.col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:4px;font-size:.8rem;font-weight:700;font-variant-numeric:tabular-nums}
+.col i{display:block;width:min(100%,38px);background:var(--amber);border-radius:4px 4px 0 0}
+.xl{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;text-align:center;font-size:.8rem;color:var(--muted);padding-top:6px}
+.check{flex-direction:row;align-items:center;gap:8px}.check input{width:20px;min-height:20px;height:20px;accent-color:var(--forest)}
+dialog{border:1px solid var(--line);border-radius:14px;padding:20px;width:min(480px,calc(100vw - 32px));max-height:calc(100dvh - 40px);color:var(--ink)}
+dialog::backdrop{background:#0b1f17aa}
+#toast{position:fixed;inset:auto auto calc(16px + env(safe-area-inset-bottom,0px)) 50%;margin:0;border:0;overflow:visible;height:auto;transform:translateX(-50%);background:var(--ink);color:#fff;padding:11px 18px;border-radius:10px;font-weight:600;z-index:20;width:max-content;max-width:calc(100vw - 32px)}
+footer{border-top:1px solid var(--line);padding-block:18px;font-size:.85rem;color:var(--muted)}
+.reset{margin-left:auto;background:none;border:0;padding:10px 4px;min-height:44px;font:500 .78rem var(--body);color:#7A8C84;text-decoration:underline;cursor:pointer}
+.reset:hover{color:var(--ink)}
+footer .wrap{display:flex;gap:12px 24px;justify-content:space-between;flex-wrap:wrap;align-items:center}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;padding:3px;background:var(--bg)}
+.seg button{border:0;background:none;border-radius:8px;padding:8px 14px;min-height:40px;font:700 .9rem var(--body);color:var(--muted);cursor:pointer}
+.seg button[aria-selected="true"]{background:var(--forest);color:#fff}
+.drop{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;border:2px dashed #9FB8AB;border-radius:12px;padding:22px 14px;background:var(--soft);cursor:pointer;font-weight:600}
+.drop.over{border-color:var(--amber);background:var(--amber-soft)}
+.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.drop:focus-within{outline:3px solid var(--amber);outline-offset:2px}
+.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.samples button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px;cursor:pointer;font:600 .82rem var(--body);color:var(--ink);display:flex;flex-direction:column;gap:5px}
+.samples img,.pv{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:7px;display:block}
+.pv{max-height:200px;margin-top:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 10px}
+.chips span{background:var(--soft);border:1px solid #CFE0D7;border-radius:999px;padding:4px 12px;font-weight:600;font-size:.9rem}
+.chips span.g{background:var(--amber-soft);border-color:#F5D9AA;color:var(--amber-ink)}
+.ex{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.ex button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font:500 .85rem var(--body);cursor:pointer}
+@media (max-width:520px){.samples{gap:6px}.seg{width:100%}.seg button{flex:1}}
+.tag.gA{background:var(--soft);color:var(--forest)}.tag.gB{background:var(--amber-soft);color:var(--amber-ink)}.tag.booked,.tag.eff{background:var(--forest);color:#fff}
+.bundler{border:2px solid var(--amber);background:var(--amber-soft);display:flex;flex-direction:column;gap:14px}
+.clusters{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.cluster{display:flex;flex-direction:column;gap:10px;border-left:6px solid var(--amber)}
+.mini{display:flex;gap:22px;flex-wrap:wrap}.mini>div{display:flex;flex-direction:column}
+.stops{margin:0;padding-left:18px;font-size:.88rem;color:var(--muted)}
+.cert{border:2px double var(--amber);border-radius:10px;padding:14px;background:var(--amber-soft)}
+.listing.done{opacity:.65}.listing .actions{margin-top:auto}
+#mktImpact .v{transition:color .6s}#mktImpact.pulse .v{color:var(--amber)}
+#bookDlg{width:min(560px,calc(100vw - 32px))}
+.badge{pointer-events:none;user-select:none;border:1px solid #F5D9AA;background:var(--amber-soft);color:var(--amber-ink);border-radius:999px;padding:6px 14px;font:700 .85rem var(--body)}
+.acct{display:flex;align-items:center;gap:6px;margin-left:auto}
+.linkbtn{background:none;border:0;color:var(--forest);font:700 .85rem var(--body);text-decoration:underline;cursor:pointer;min-height:44px;padding:0 8px}
+.auth{max-width:540px;margin:16px auto;display:flex;flex-direction:column;gap:14px}
+.rolepick{display:grid;grid-template-columns:1fr 1fr;gap:10px;border:0;padding:0;margin:0}
+.rolepick label{flex-direction:row;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:12px;cursor:pointer}
+.rolepick label:has(input:checked){border-color:var(--forest);background:var(--soft)}
+.demo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rmap{height:280px;border-radius:10px;border:1px solid var(--line);overflow:hidden;background:var(--soft)}.rmap svg{width:100%;height:100%;display:block}
+#routeDlg{width:min(720px,calc(100vw - 32px))}#routeBox{display:flex;flex-direction:column;gap:12px}
+.about ul{margin:8px 0 0;padding-left:20px;display:grid;gap:6px}
+@media (max-width:520px){.rolepick,.demo{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" onload="window.lfOK=1"><script async src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+</head>
+<body>
+
+<header><div class="wrap bar">
+  <a class="brand" href="#home">
+    <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#1B4332"/><path d="M14 22V8" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M14 13c-4 0-6-2-6-6 4 0 6 2 6 6zM14 17c4 0 6-2 6-6-4 0-6 2-6 6z" fill="#F59E0B"/></svg>
+    KrishiCycle</a>
+  <nav aria-label="Main">
+    <a href="#home" data-tab="home">Home</a>
+    <a href="#sell" data-tab="sell"><span class="long">Farmer Portal (Sell Waste)</span><span class="short">Sell Waste</span></a>
+    <a href="#market" data-tab="market"><span class="long">Buyer Marketplace</span><span class="short">Market</span></a>
+    <a href="#impact" data-tab="impact"><span class="long">Climate Impact</span><span class="short">Impact</span></a>
+    <a href="#about" data-tab="about"><span class="long">About Us</span><span class="short">About</span></a>
+  </nav>
+  <div class="acct" id="acct" hidden><span class="badge" id="badge" aria-label="Signed-in account type"></span><button type="button" class="linkbtn" id="logout">Log out</button></div>
+</div></header>
+
+<main class="wrap">
+<section class="view" id="v-auth" hidden>
+  <div class="card auth">
+    <div><h2>Welcome to KrishiCycle</h2><p class="sub">Log in or sign up to open your Farmer or Buyer workspace. Hackathon demo: your profile is saved only in this browser.</p></div>
+    <div class="seg" role="tablist" aria-label="Account"><button type="button" role="tab" id="tIn" aria-selected="true">Log In</button><button type="button" role="tab" id="tUp" aria-selected="false">Sign Up</button></div>
+    <form id="authForm" class="fields" novalidate>
+      <label class="full su" hidden>Name / Cooperative or Company Name<input id="aName" maxlength="60" autocomplete="organization"></label>
+      <label class="full">Phone or Email<input id="aContact" maxlength="60" placeholder="+977-9845XXXXXX" autocomplete="username"></label>
+      <label class="full su" hidden>District<input id="aDist" list="districts" maxlength="40" placeholder="e.g. Chitwan"></label>
+      <fieldset class="full rolepick"><legend class="sub" style="font-weight:600;margin-bottom:6px">I am a (required)</legend>
+        <label><input type="radio" name="arole" value="farmer">Farmer — Sell Crop Residue</label>
+        <label><input type="radio" name="arole" value="buyer">Buyer — Industrial Biomass Buyer</label></fieldset>
+      <button type="submit" class="btn btn-green full" id="authGo">Log In</button>
+    </form>
+    <div class="demo"><button type="button" class="btn btn-amber" data-demo="farmer">Quick Demo: Enter as Farmer</button><button type="button" class="btn btn-line" data-demo="buyer">Quick Demo: Enter as Buyer</button></div>
+  </div>
+</section>
+
+<section class="view about" id="v-about" hidden>
+  <div class="head"><div><h2>About KrishiCycle</h2><p class="sub">Clean fuel from Nepal's own harvests.</p></div></div>
+  <div class="card"><h3>Our Aim &amp; Mission</h3><p style="margin-top:8px">To end open-field crop burning in Nepal while replacing imported industrial coal with clean, local agricultural biomass. Straw, husks and stalks stop being smoke and become income for farmers and fuel for industry.</p></div>
+  <div class="card"><h3 style="margin-bottom:12px">Core Goals</h3><ol class="steps">
+    <li><b>Zero-waste harvests</b><span>Every bale of residue finds a use instead of a match.</span></li>
+    <li><b>Cleaner air, glaciers protected</b><span>Less smoke and black carbon settling on Himalayan snow and ice.</span></li>
+    <li><b>Local rural energy chains</b><span>Fuel is grown, baled and bought within a short radius, keeping money in rural districts.</span></li></ol></div>
+  <h3 style="margin-bottom:-8px">How We Help Both Parties</h3>
+  <div class="two">
+    <div class="card"><h3>For Farmers</h3><ul><li>Turn discarded straw, husks and stalks into immediate cash income in NPR.</li><li>Estimate your yield from ropani or bigha of land.</li><li>List in 30 seconds with AI (Snap-to-List and Quick Chat).</li><li>Get farm-gate pickup, so you don't need a truck.</li></ul></div>
+    <div class="card"><h3>For Industrial Buyers</h3><ul><li>Source affordable, locally bundled biomass within a short radius.</li><li>Compare the true heat cost (Rs./GJ), not just the price per kg.</li><li>See delivery cost and route before you book.</li><li>Receive verified CO₂ offset certificates.</li></ul></div>
+  </div>
+</section>
+
+<section class="view" id="v-home">
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Turn Crop Waste Into <em>Clean Industrial Fuel</em></h1>
+      <p>Straw, husk and stalks that would be burned in the field can heat brick kilns and feed pellet and biofuel plants. KrishiCycle connects Nepal's farmers with the industries that need that fuel.</p>
+      <div class="cta">
+        <button type="button" class="btn btn-amber" data-go="farmer">I'm a Farmer — List Crop Residue</button>
+        <button type="button" class="btn btn-ghost" data-go="buyer">I'm an Industry — Source Biomass</button>
+      </div>
+    </div>
+    <svg viewBox="0 0 320 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect width="320" height="300" fill="#22533F"/>
+      <circle cx="236" cy="78" r="36" fill="#F59E0B"/>
+      <path d="M0 150Q80 100 170 140T320 122V300H0Z" fill="#2D6A4F"/>
+      <path d="M0 188Q90 148 180 182T320 168V300H0Z" fill="#B45309"/>
+      <path d="M0 220Q100 190 190 218T320 206V300H0Z" fill="#D97706"/>
+      <g fill="none" stroke="#FCD34D" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 12">
+        <path d="M0 240Q100 212 190 238T320 228"/><path d="M0 262Q100 238 190 260T320 252"/><path d="M0 284Q100 266 190 282T320 276"/></g>
+      <g transform="translate(64 214)"><rect x="-34" y="-20" width="68" height="42" rx="10" fill="#FBBF24"/><path d="M-13-20V22M13-20V22" stroke="#92500A" stroke-width="4"/></g>
+    </svg>
+  </div>
+  <div class="stats" id="homeStats"></div>
+  <p class="note" id="statNote"></p>
+  <ol class="steps">
+    <li><b>Farmers list residue</b><span>Enter the crop and quantity, or estimate it from your ropani or bigha of land.</span></li>
+    <li><b>Industries request supply</b><span>Compare price per kg and cost per unit of heat, then send an offer.</span></li>
+    <li><b>Agree, collect, get paid</b><span>The farmer accepts, the buyer collects the load, and payment is settled directly.</span></li>
+  </ol>
+  <div class="card"><div class="head"><h3>Available now by crop</h3><a class="btn btn-line btn-sm" id="homeMkt" href="#market" hidden>Open marketplace</a></div><div id="cropBoard"></div></div>
+</section>
+
+<section class="view" id="v-sell" hidden>
+  <div class="head"><div><h2>Sell your crop waste</h2><p class="sub">List what's left after harvest and set your own price.</p></div></div>
+  <div class="card" id="quick">
+    <div class="head"><div><h3>List in 30 seconds</h3><p class="sub">Type what you have in Quick Chat, or try a demo photo. We suggest values for the form below, and you can change any of them.</p></div>
+      <div class="seg" role="tablist" aria-label="Listing mode"><button type="button" role="tab" id="tSnap" aria-selected="true" aria-controls="qSnap" tabindex="0">Snap-to-List</button><button type="button" role="tab" id="tChat" aria-selected="false" aria-controls="qChat" tabindex="-1">Quick Chat</button></div></div>
+    <div id="qSnap" role="tabpanel" aria-labelledby="tSnap" style="margin-top:14px">
+      <p class="note" style="margin-bottom:10px">Demo only: photo analysis is a placeholder that guesses the crop, grade and weight from the colours in the picture. Always check the numbers.</p>
+      <label class="drop" id="drop"><input type="file" id="qFile" accept="image/*"><b>Drop a photo of your crop waste here</b><span class="note">or tap to take or choose a photo</span></label>
+      <div class="samples" id="samples"></div>
+      <img class="pv" id="pv" alt="Photo being analyzed" hidden>
+    </div>
+    <div id="qChat" role="tabpanel" aria-labelledby="tChat" hidden style="margin-top:14px">
+      <label>Tell us what you have, in English, Nepali or Romanized Nepali<textarea id="qText" rows="3" maxlength="300" placeholder="5 ropani dhan ko paral xa Chitwan ma"></textarea></label>
+      <div class="ex"><button type="button" data-t="5 ropani dhan ko paral xa Chitwan ma">5 ropani dhan ko paral xa Chitwan ma</button><button type="button" data-t="800 kg dry maize stalks in Bara">800 kg dry maize stalks in Bara</button><button type="button" data-t="२ बिघा उखुको बगास मोरङमा">२ बिघा उखुको बगास मोरङमा</button></div>
+      <button type="button" class="btn btn-green" id="qGo" style="margin-top:12px">Fill my listing</button>
+    </div>
+    <p class="note" id="qNote" aria-live="polite" style="margin-top:12px"></p>
+    <div id="qOut" hidden>
+      <div class="chips" id="qChips"></div>
+      <div class="earn"><span>You Earn: <b id="qPay"></b></span><span>Smoke Prevented: <b id="qSmoke"></b></span></div>
+      <p class="note" style="margin-top:8px">Check the details in the form below and change anything that looks off.</p>
+      <div class="fields" style="margin-top:12px;align-items:end"><label>Your name or cooperative<input id="qName" maxlength="60" autocomplete="name"></label><button type="button" class="btn btn-amber" id="qPub">Publish Listing</button></div>
+    </div>
+  </div>
+  <div class="two">
+    <div class="card">
+      <form class="grid" id="listForm" autocomplete="on">
+        <label class="full">Crop residue<select id="crop"></select></label>
+        <div class="full earn" style="background:var(--soft);border-color:#CFE0D7;display:block">
+          <h3 style="margin-bottom:8px">Estimate from land area</h3>
+          <div class="fields">
+            <label>Land<span class="pair"><input id="land" type="number" min="0" step="any" inputmode="decimal" placeholder="e.g. 5" aria-label="Land area"><select id="landUnit" aria-label="Land unit"></select></span></label>
+            <label>Region<select id="region"><option value="0">Terai (lowland)</option><option value="1">Hills</option></select></label>
+          </div>
+          <p class="note" id="estimate" style="margin-top:8px">Enter your land area to see roughly how much residue it yields.</p>
+          <button type="button" class="btn btn-line btn-sm" id="useEstimate" hidden style="margin-top:8px">Use this quantity</button>
+        </div>
+        <label>Quantity<span class="pair"><input id="qty" type="number" min="0.001" step="any" required inputmode="decimal" aria-label="Quantity"><select id="qtyUnit" aria-label="Weight unit"><option value="1">kg</option><option value="1000">metric tons</option></select></span></label>
+        <label>Asking price (Rs. per kg)<input id="price" type="number" min="0.1" step="any" required inputmode="decimal"></label>
+        <label>District<input id="district" list="districts" required maxlength="40" placeholder="e.g. Chitwan"></label>
+        <label>Ready from<input id="ready" type="date" required></label>
+        <label>Your name or cooperative<input id="fname" required maxlength="60"></label>
+        <label>Phone (optional)<input id="phone" type="tel" maxlength="20"></label>
+        <label>Condition<select id="form"><option>Loose</option><option>Baled</option><option>Bagged</option></select></label>
+        <label>Dryness<select id="gradeSel"><option value="A">Grade A · dry</option><option value="B">Grade B · semi-dry</option></select></label>
+        <p class="full note">Everyone who can open this app can see your listing, including your name and phone.</p>
+        <div class="full earn"><span>You could earn</span><b id="earn">Rs. 0</b></div>
+        <button class="btn btn-green full" id="publishBtn" type="submit">Publish listing</button>
+      </form>
+      <datalist id="districts"><option>Jhapa</option><option>Morang</option><option>Sunsari</option><option>Siraha</option><option>Dhanusha</option><option>Sarlahi</option><option>Rautahat</option><option>Bara</option><option>Parsa</option><option>Chitwan</option><option>Nawalparasi</option><option>Rupandehi</option><option>Kapilvastu</option><option>Dang</option><option>Banke</option><option>Bardiya</option><option>Kailali</option><option>Kanchanpur</option><option>Kavrepalanchok</option><option>Bhaktapur</option><option>Lalitpur</option><option>Kathmandu</option><option>Kaski</option></datalist>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:18px;min-width:0">
+      <div class="card"><h3>Requests from buyers</h3><div id="incoming"></div></div>
+      <div class="card"><h3>My Active Listings</h3><div id="mine"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="v-market" hidden>
+  <div class="head"><div><h2>Source biomass</h2><p class="sub">Compare supply by price, quantity and cost per gigajoule of heat.</p></div>
+    <button type="button" class="btn btn-line btn-sm" id="csvBtn" hidden>Export CSV</button></div>
+  <div class="stats" id="marketStats"></div>
+  <h3 style="margin-bottom:-8px">Climate impact from agreed sales</h3><div class="stats" id="mktImpact"></div>
+  <div class="card filters">
+    <label>Crop<select id="fCrop"></select></label>
+    <label>District<select id="fDistrict"></select></label>
+    <label>Max price (Rs./kg)<input id="fPrice" type="number" min="0" step="any" placeholder="Any"></label>
+    <label>Min quantity (kg)<input id="fQty" type="number" min="0" step="100" placeholder="Any"></label>
+    <label>Sort by<select id="fSort"><option value="near">Nearest first</option><option value="new">Newest</option><option value="gj">Cheapest heat</option><option value="price">Lowest price</option><option value="qty">Largest quantity</option></select></label>
+    <label>Your facility<select id="fFac"></select></label>
+    <label>Distance radius<select id="fRad"><option value="15">Within 15 km</option><option value="30">Within 30 km</option><option value="50">Within 50 km</option><option value="0" selected>Any distance</option></select></label>
+  </div>
+  <section class="card bundler" aria-labelledby="bundH">
+    <div class="head"><div><h3 id="bundH" style="font-size:1.4rem">AI Smart Batch Bundler</h3><p class="sub">Most small farms can't fill a truck. Group 3 to 5 nearby listings from one district into a single pickup cluster, using your filters.</p></div>
+    <button type="button" class="btn btn-amber" id="bundleBtn">Auto-Bundle Nearby Farms</button></div>
+    <div class="clusters" id="clusters" aria-live="polite"></div>
+  </section>
+  <div class="listings" id="listings"></div>
+  <div class="card"><h3>My supply requests</h3><div id="myOrders"></div></div>
+</section>
+
+<section class="view" id="v-impact" hidden>
+  <div class="head"><div><h2>Climate impact</h2><p class="sub">Estimated from sales that farmers have accepted.</p></div></div>
+  <div class="stats" id="impactStats"></div>
+  <div class="card"><h3>Open-field burning vs KrishiCycle conversion</h3><p class="note">Tons CO₂e per transaction, most recent eight sales.</p>
+    <div class="legend"><span><i class="bb"></i>Open-field burning emissions</span><span><i class="kb"></i>KrishiCycle biofuel conversion</span></div>
+    <div id="cmp"></div><p class="note" id="cmpNote"></p></div>
+  <div class="card"><h3>Booked batches and sustainability reports</h3><div id="batchList"></div></div>
+  <div class="two">
+    <div class="card" style="display:flex;flex-direction:column;gap:12px"><h3>Try your own volume</h3>
+      <div class="fields"><label>Residue<select id="cCrop"></select></label><label>Metric tons<input id="cTons" type="number" min="0" step="any" value="100"></label></div>
+      <div id="calcOut"></div></div>
+    <div class="card" style="display:flex;flex-direction:column;gap:10px"><h3>How the estimate works</h3>
+      <p>Prevented CO₂e = dry tons × 1.45. Dry tons = tons sold × (1 − moisture). This is an illustrative baseline for open-field burning, counting methane, nitrous oxide and black carbon smoke as CO₂e.</p>
+      <p>Conversion pathway (baling, transport, combustion) is assumed at 10% of the burning baseline, which is what the chart's second bar shows.</p>
+      <p>Coal replaced = heat in the residue (calorific value × dry share) ÷ 24 GJ per ton of coal.</p>
+      <p class="note">All figures are upper-bound estimates, not audited measurements. Calorific values and residue ratios for rice, wheat and maize come from a Nepal field study; sugarcane and mustard are working assumptions.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span id="mode">Connecting to the shared marketplace…</span><span>Farmer and Industry are shortcuts. Every page is open to everyone.</span>
+  <label class="check"><input type="checkbox" id="sampleToggle" checked>Show sample data</label><button type="button" class="reset" id="resetBtn">Reset demo data</button></div></footer>
+
+<dialog id="orderDlg">
+  <form id="orderForm" class="fields">
+    <div class="full"><h3>Request supply</h3><p class="note" id="orderFor"></p></div>
+    <label>Your company<input id="bName" required maxlength="60"></label>
+    <label>Industry<select id="bType"><option>Brick kiln</option><option>Pellet manufacturer</option><option>Biofuel plant</option></select></label>
+    <label>Quantity (kg)<input id="oQty" type="number" min="1" step="any" required></label>
+    <label>Offer (Rs. per kg)<input id="oPrice" type="number" min="0.1" step="any" required></label>
+    <label class="full">Note to farmer (optional)<input id="oNote" maxlength="160" placeholder="Pickup date, baling needs"></label>
+    <div class="full earn"><span>Total, before transport</span><b id="oTotal">Rs. 0</b></div>
+    <button type="button" class="btn btn-line" id="oCancel">Close</button>
+    <button type="submit" class="btn btn-amber">Send request</button>
+  </form>
+</dialog>
+<dialog id="bookDlg" aria-label="Confirm pickup booking"><form id="bookForm" class="fields"></form></dialog>
+<dialog id="profDlg" aria-label="Farmer profile"></dialog>
+<dialog id="routeDlg" aria-label="Route and cost map"><div id="routeBox"></div><div class="actions" style="margin-top:12px"><button type="button" class="btn btn-line" data-close>Close</button></div></dialog>
+<dialog id="certDlg" aria-label="Sustainability report"></dialog>
+<dialog id="resetDlg" aria-label="Reset demo data"><div class="fields"><div class="full"><h3>Reset demo data?</h3><p class="note" style="margin-top:6px">This deletes every listing and supply request added to the marketplace, by anyone using it, and restores the built-in sample data, filters and bundled clusters.</p></div><button type="button" class="btn btn-line" id="resetNo">Cancel</button><button type="button" class="btn btn-amber" id="resetGo">Reset now</button></div></dialog>
+<div id="toast" role="status" popover="manual"></div>
+
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+// ncv = MJ/kg dry. y = crop yield kg/ha [Terai, Hills]. rpr = residue per unit of crop. col = share that can be collected.
+const CROPS={
+  rice_straw:{n:"Paddy straw",ncv:15.8,m:.12,y:[3550,2356],rpr:1.97,col:.6,price:6},
+  rice_husk:{n:"Rice husk",ncv:16.57,m:.10,y:[3550,2356],rpr:.36,col:1,price:11},
+  wheat_straw:{n:"Wheat straw",ncv:17.46,m:.12,y:[2396,1970],rpr:1.46,col:.6,price:7},
+  maize_stalk:{n:"Maize stalks",ncv:15.44,m:.15,y:[3000,2316],rpr:2.12,col:.6,price:5},
+  maize_cob:{n:"Maize cobs",ncv:15.57,m:.12,y:[3000,2316],rpr:.28,col:1,price:8},
+  cane_trash:{n:"Sugarcane trash",ncv:15.5,m:.15,y:[45000,35000],rpr:.1,col:.6,price:4.5,assumed:1},
+  mustard:{n:"Mustard stalks",ncv:15.5,m:.12,y:[1100,900],rpr:1.8,col:.6,price:6,assumed:1},
+  cane_bagasse:{n:"Sugarcane bagasse",ncv:17.3,m:.15,y:[45000,35000],rpr:.28,col:1,price:4.5,assumed:1},
+  wheat_husk:{n:"Wheat husk",ncv:16.5,m:.10,y:[2396,1970],rpr:.2,col:1,price:7.5,assumed:1}
+};
+const UNITS={ropani:["ropani",508.72],bigha:["bigha",6772.63],kattha:["kattha",338.63],ha:["hectare",10000]};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num=v=>{const n=Number(v);return Number.isFinite(n)&&n>0?n:0};
+const fmt=(n,d=0)=>n.toLocaleString("en-IN",{maximumFractionDigits:d});
+const rs=n=>"Rs. "+fmt(n);
+const tons=kg=>fmt(kg/1000,kg<10000?2:1)+" t";
+const crop=k=>CROPS[k]||CROPS.rice_straw;
+const heat=k=>crop(k).ncv*(1-crop(k).m); // GJ per ton as delivered
+const BASE=1.45,PATH=.1,COAL_GJ=24; // illustrative: t CO2e prevented per dry ton; pathway emissions as share of burning; GJ per ton coal
+const co2=(k,t)=>t*(1-crop(k).m)*BASE;
+const burnE=(k,t)=>co2(k,t)/(1-PATH),pathE=(k,t)=>burnE(k,t)-co2(k,t),coalT=(k,t)=>t*heat(k)/COAL_GJ;
+const day=d=>{const p=n=>String(n).padStart(2,"0");return d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate())}; // local date, not UTC
+const monthsAgo=(m,d=8)=>{const x=new Date();x.setDate(1);x.setMonth(x.getMonth()-m);x.setDate(m?d:1);return x.getTime()};
+const store=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
+
+/* Sample data ships with the page and is never written to the database. Demo set: 10 active listings (two 3-farm clusters in Chitwan and Bara), plus 4 sold-out historical listings behind 4 delivered transactions. */
+const ago=h=>Date.now()-h*36e5;
+function fakePhone(s){let h=7;for(const c of String(s))h=(h*31+c.charCodeAt(0))>>>0;return "+977-98"+["45","41","42","46","47","51","61","62"][h%8]+String(100000+h%900000)}
+const mk=(id,c,kg,price,district,muni,farmer,form,grade,off,h)=>({id,sample:true,crop:c,qtyKg:kg,price,district,muni,farmer,phone:fakePhone(id),ready:day(new Date()),form,grade,off,created:ago(h),owner:"sample"});
+const SAMPLE_L=[
+  /* Chitwan cluster: 1,100 + 950 + 1,100 = 3,150 kg */
+  mk("s1","rice_straw",1100,6,"Chitwan","Ratnanagar","Ram Bahadur Thapa","Baled","A",6,2),
+  mk("s2","maize_stalk",950,5,"Chitwan","Khairahani","Sita Tamang","Loose","A",11,5),
+  mk("s3","rice_straw",1100,6.2,"Chitwan","Rapti","Kamal Gurung","Baled","A",14,9),
+  /* Bara cluster: 1,400 x 3 = 4,200 kg */
+  mk("s4","rice_straw",1400,5.8,"Bara","Kolhabi","Surya Prasad Yadav","Baled","A",8,3),
+  mk("s5","maize_stalk",1400,4.9,"Bara","Jitpur Simara","Mohan Sah","Loose","B",12,7),
+  mk("s6","wheat_husk",1400,7.2,"Bara","Pheta","Rukmini Kushwaha","Bagged","A",17,11),
+  /* Other regions */
+  mk("s7","cane_bagasse",1200,4.4,"Morang","Urlabari","Dil Maya Rai","Loose","B",9,14),
+  mk("s8","maize_stalk",650,5.2,"Sunsari","Inaruwa","Gopal Chaudhary","Loose","A",7,20),
+  mk("s9","wheat_husk",750,7,"Rupandehi","Tilottama","Laxmi Devi Shrestha","Bagged","A",10,26),
+  mk("s10","maize_stalk",350,5.5,"Kavrepalanchok","Panauti","Bishnu Maya Tamang","Loose","B",5,32)
+];
+/* Historical listings: fully sold, so they never appear as open supply but feed the impact tab and certificates */
+const hist=(id,c,kg,price,district,muni,farmer,form,m,d)=>({...mk(id,c,kg,price,district,muni,farmer,form,"A",0,0),created:monthsAgo(m,d)-864e5*3});
+SAMPLE_L.push(
+  hist("h1","wheat_straw",7200,7,"Rupandehi","Sainamaina","Butwal Krishi Sahakari","Baled",4,12),
+  hist("h2","rice_husk",12500,11,"Chitwan","Bharatpur","Narayani Rice Millers Cooperative","Bagged",3,5),
+  hist("h3","cane_bagasse",18000,4.5,"Sunsari","Inaruwa","Koshi Cane Growers Group","Loose",2,19),
+  hist("h4","maize_stalk",8400,4.8,"Bara","Nijgadh","Bara Maize Farmers Union","Loose",1,9));
+const so=(id,l,price,m,d,type,buyer,cert)=>{const x=SAMPLE_L.find(z=>z.id===l);return{id,sample:true,listing:l,crop:x.crop,qtyKg:x.qtyKg,price,status:"delivered",buyer,type,created:monthsAgo(m,d)-864e5*2,agreed:monthsAgo(m,d),buyerId:"sample",cert}};
+const SAMPLE_O=[
+  so("o1","h1",7,4,12,"Pellet manufacturer","Lumbini Bio-Pellets Pvt. Ltd.","KC-2026-7D2E41"),
+  so("o2","h2",11,3,5,"Brick kiln","Narayani Eco-Bricks","KC-2026-B91A07"),
+  so("o3","h3",4.5,2,19,"Biofuel plant","Koshi Biomass Energy Pvt. Ltd.","KC-2026-3C58FA"),
+  so("o4","h4",4.8,1,9,"Brick kiln","Bara Green Kiln Industries","KC-2026-E04B6D")
+];
+
+let listings=[],orders=[],db=null,me=store("kc-me"),role=null,orderTarget=null,downloads=null,dbState="loading",localOrders=[],armed={id:null,t:0};
+if(!me){me="v"+Math.random().toString(36).slice(2,10);store("kc-me",me)}
+
+const showSample=()=>$("sampleToggle").checked;
+const allL=()=>[...listings,...(showSample()?SAMPLE_L:[])];
+const isSampleListing=id=>SAMPLE_L.some(s=>s.id===id);
+/* Orders on sample listings live only in this tab (localOrders); they are never written to the shared database. */
+const allOrders=()=>[...orders,...localOrders];
+const allO=()=>[...allOrders().filter(o=>showSample()||!isSampleListing(o.listing)),...(showSample()?SAMPLE_O:[])];
+const sold=()=>allO().filter(o=>o.status==="accepted"||o.status==="delivered");
+const left=l=>Math.max(0,num(l.qtyKg)-sold().filter(o=>o.listing===l.id).reduce((a,o)=>a+num(o.qtyKg),0));
+const totals=(coal=true)=>sold().reduce((a,o)=>{const t=num(o.qtyKg)/1000;a.t+=t;a.c+=co2(o.crop,t,coal);a.r+=num(o.qtyKg)*num(o.price);a.k+=coalT(o.crop,t);return a},{t:0,c:0,r:0,k:0});
+
+const POP=typeof HTMLElement!=="undefined"&&"showPopover" in HTMLElement.prototype;
+if(!POP){$("toast").removeAttribute("popover");$("toast").hidden=true}
+function toast(m){const t=$("toast");t.textContent=m;
+if(POP){try{t.hidePopover()}catch(e){}try{t.showPopover()}catch(e){}}else t.hidden=false;
+clearTimeout(toast.h);toast.h=setTimeout(()=>{if(POP){try{t.hidePopover()}catch(e){}}else t.hidden=true},3500)}
+const denied=e=>/permission|denied|forbidden|unauthori|read.?only|view.?only/i.test(String((e&&e.code)||"")+" "+String((e&&e.message)||""));
+
+/* One write path: the shared database when this view has it, otherwise this tab's memory. */
+async function save(col,id,data,opts={}){
+if(dbState==="loading"){toast("Still connecting to the shared marketplace. Try again in a moment.");return false}
+if(db&&!opts.local){
+try{
+const ref=db.doc(col+"/"+id);
+if(opts.patch){ // change only the named fields so a concurrent edit to other fields isn't overwritten
+if(typeof ref.update==="function")await ref.update(data);
+else{const cur=(col==="orders"?orders:listings).find(x=>x.id===id);await ref.set({...(cur?strip(cur):{}),...data})}
+}else await ref.set(data);
+return true}
+catch(e){console.error("Save failed",e);toast(denied(e)?"You have view-only access, so this wasn't saved.":"Couldn't save. Check your connection and try again.");return false}
+}
+const arr=col==="listings"?listings:(opts.local?localOrders:orders),i=arr.findIndex(x=>x.id===id);
+if(i<0)arr.push({...data,id});else arr[i]={...arr[i],...data,id};
+render();return true;
+}
+async function remove(col,id){
+if(dbState==="loading"){toast("Still connecting to the shared marketplace. Try again in a moment.");return false}
+if(db){try{await db.doc(col+"/"+id).delete();return true}catch(e){console.error("Remove failed",e);toast(denied(e)?"You have view-only access, so this wasn't removed.":"Couldn't remove it. Try again.");return false}}
+listings=listings.filter(x=>x.id!==id);render();return true;
+}
+const newId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const strip=o=>{const {id,...d}=o;return d};
+
+const stat=(v,l,s)=>`<div class="card stat"><div class="v">${v}</div><div class="l">${l}</div><div class="s">${s}</div></div>`;
+const statCards=()=>{const x=totals();return stat(fmt(x.t,1)+" t","Crop Waste Diverted","From open-field burning")+stat(fmt(x.c,1)+" t","CO₂e & Black Carbon Smoke Prevented","About 1.45 t CO₂e per dry ton (illustrative)")+stat(fmt(x.k,1)+" t","Coal / Fossil Fuel Replaced","At 24 GJ of heat per ton of coal")+stat(rs(x.r),"Direct Extra Income for Farmers","Paid for residue that would have been burned")};
+const tag=(c,t)=>`<span class="tag ${c}">${t}</span>`;
+const empty=t=>`<p class="empty">${t}</p>`;
+const orderRow=(o,actions)=>{const l=allL().find(x=>x.id===o.listing),st=String(o.status||"unknown");return `<div class="row"><div><b>${esc(crop(o.crop).n)}, ${fmt(num(o.qtyKg))} kg at Rs. ${fmt(num(o.price),2)}</b><div class="note">${actions.who(o,l)}</div></div><div class="actions">${tag(esc(st),esc(o.cert&&st==="accepted"?"Booked":st[0].toUpperCase()+st.slice(1)))}${actions.buttons(o,l)}</div></div>`};
+const act=(a,id,label,c="btn-line")=>`<button type="button" class="btn btn-sm ${c}" data-act="${a}" data-id="${esc(id)}">${label}</button>`;
+
+let renderErr=false;
+function render(){try{renderAll();renderErr=false}catch(e){console.error("KrishiCycle render failed",e);if(!renderErr){renderErr=true;toast("Some shared data couldn\u2019t be displayed.")}}}
+function renderAll(){
+  const open=allL().map(l=>({...l,left:left(l)})).filter(l=>l.left>0);
+  $("homeStats").innerHTML=statCards(true);
+  $("statNote").textContent=showSample()?"Totals include sample data. Turn it off at the bottom of the page to see only real entries.":"Totals show real entries only and update as sales are accepted.";
+
+  const board=Object.keys(CROPS).map(k=>{const a=open.filter(l=>l.crop===k);return a.length?{k,kg:a.reduce((s,l)=>s+l.left,0),lo:Math.min(...a.map(l=>num(l.price)))}:null}).filter(Boolean).sort((a,b)=>b.kg-a.kg);
+  $("cropBoard").innerHTML=board.length?`<div class="scroll"><table><tr><th>Residue</th><th>Available</th><th>From (Rs./kg)</th></tr>${board.map(b=>`<tr><td>${crop(b.k).n}</td><td>${tons(b.kg)}</td><td>${fmt(b.lo,2)}</td></tr>`).join("")}</table></div>`:empty("No residue listed yet. Publish the first listing from the Farmer Portal.");
+
+  /* farmer */
+  const mine=listings.filter(l=>l.owner===me).sort((a,b)=>b.created-a.created);
+  $("mine").innerHTML=mine.length?mine.map(l=>`<div class="row"><div><b>${esc(crop(l.crop).n)}, ${tons(num(l.qtyKg))}</b><div class="note">Rs. ${fmt(num(l.price),2)}/kg · ${esc(l.district)} · ${tons(left(l))} unsold</div></div>${act("remove",l.id,armed.id===l.id?"Tap again to remove":"Remove")}</div>`).join(""):empty("Your listings appear here after you publish one.");
+  const ids=new Set(mine.map(l=>l.id));
+  const inc=orders.filter(o=>ids.has(o.listing)&&o.status!=="cancelled").sort((a,b)=>b.created-a.created);
+  $("incoming").innerHTML=inc.length?inc.map(o=>orderRow(o,{
+    who:o=>`${esc(o.buyer)} (${esc(o.type)}) · ${rs(num(o.qtyKg)*num(o.price))}${o.note?" · "+esc(o.note):""}`,
+    buttons:o=>(o.status==="pending"?act("accept",o.id,"Accept","btn-green")+act("decline",o.id,"Decline"):o.status==="accepted"?act("deliver",o.id,"Mark collected"):"")+(o.status==="pending"||o.status==="accepted"?act("route",o.id,"View Route & Profit"):"")
+  })).join(""):empty("When a buyer requests your residue, accept or decline it here.");
+
+  /* market */
+  const ds=[...new Set(open.map(l=>String(l.district)))].sort(), sel=$("fDistrict"), cur=sel.value;
+  const opts='<option value="">All districts</option>'+ds.map(d=>`<option>${esc(d)}</option>`).join("");
+  if(sel.dataset.o!==opts){sel.innerHTML=opts;sel.dataset.o=opts;sel.value=ds.includes(cur)?cur:""}
+  const list=filtered(open);
+  const kg=list.reduce((s,l)=>s+l.left,0), val=list.reduce((s,l)=>s+l.left*num(l.price),0), gj=list.reduce((s,l)=>s+l.left/1000*heat(l.crop),0);
+  $("marketStats").innerHTML=stat(tons(kg),"Supply available",list.length+(list.length===1?" listing":" listings")+" match")+stat(kg?"Rs. "+fmt(val/kg,2):"–","Average price per kg","Weighted by quantity")+stat(gj?rs(val/gj):"–","Average cost per GJ",fmt(gj)+" GJ of heat on offer");
+  const booked=allL().filter(l=>left(l)<=0&&allO().some(o=>o.listing===l.id&&o.buyerId===me&&o.cert&&o.status!=="cancelled")).map(l=>({...l,done:1}));
+  $("listings").innerHTML=list.length||booked.length?list.concat(booked).map(lcard).join(""):empty("No listings match these filters. Widen the distance, price or quantity, or choose another district.");
+  mkt(list);
+  const myO=allOrders().filter(o=>o.buyerId===me&&(showSample()||!SAMPLE_L.some(s=>s.id===o.listing))).sort((a,b)=>b.created-a.created);
+  $("myOrders").innerHTML=myO.length?myO.map(o=>orderRow(o,{
+    who:(o,l)=>l?`${esc(l.farmer)} · ${esc(l.district)} · ${rs(num(o.qtyKg)*num(o.price))}${o.slot?" · Pickup "+esc(o.slot)+" · "+esc(o.cert):""}`:"Listing removed",
+    buttons:(o,l)=>(o.status==="pending"?(l&&l.sample?act("accept",o.id,"Demo: accept as farmer","btn-green"):"")+act("cancel",o.id,"Cancel request"):"")+(o.status!=="cancelled"&&o.status!=="declined"?act("route",o.id,"View Route & Receipt"):"")
+  })).join(""):empty("Requests you send appear here with the farmer's answer.");
+
+  impact();
+}
+
+/* Distance: no street addresses are stored, so this is road-adjusted (x1.25) distance between district centres plus a spread inside the district. */
+const GEO={Jhapa:[26.64,87.89],Morang:[26.55,87.4],Sunsari:[26.6,87.15],Siraha:[26.65,86.2],Dhanusha:[26.85,85.98],Sarlahi:[26.98,85.55],Rautahat:[26.77,85.27],Bara:[27.03,84.98],Parsa:[27.01,84.88],Makwanpur:[27.43,85.03],Chitwan:[27.68,84.43],Nawalparasi:[27.65,84.12],Rupandehi:[27.5,83.45],Kapilvastu:[27.55,83.05],Dang:[28.1,82.3],Banke:[28.05,81.62],Bardiya:[28.35,81.35],Kailali:[28.7,81.3],Kanchanpur:[28.85,80.2],Kavrepalanchok:[27.62,85.55],Bhaktapur:[27.67,85.43],Lalitpur:[27.57,85.33],Kathmandu:[27.7,85.32],Kaski:[28.21,83.98]};
+let fac=store("kc-fac");if(!GEO[fac])fac="Chitwan";
+let bundled=true,clusters=[],job=null;
+const TRUCK=5000,SMALL=2500,TRKG=.8; // truck capacity kg, "small farm" ceiling kg, kg CO2 per truck-km (estimate)
+const hav=(a,b)=>{const r=Math.PI/180;return 6371*Math.hypot((b[1]-a[1])*r*Math.cos((a[0]+b[0])/2*r),(b[0]-a[0])*r)};
+const hash=t=>{let h=7;for(const c of String(t))h=(h*31+c.charCodeAt(0))>>>0;return h};
+const km=l=>{const k=Object.keys(GEO).find(x=>x.toLowerCase()===String(l.district).trim().toLowerCase());return k?Math.round(1.25*hav(GEO[fac],GEO[k])+(l.off??3+hash(l.id)%12)):null};
+const grade=l=>GL[l.grade]?l.grade:(l.form==="Loose"?"B":"A");
+const GL={A:"Grade A · dry",B:"Grade B · semi-dry"};
+const place=l=>(l.muni?esc(l.muni)+", ":"")+esc(l.district);
+const offsetKg=(c,kg)=>co2(c,kg/1000,true)*1000; // kg CO2e, same method as the Climate Impact tab
+function filtered(open){
+  const c=$("fCrop").value,d=$("fDistrict").value,p=num($("fPrice").value),q=num($("fQty").value),r=num($("fRad").value),s=$("fSort").value;
+  const by={near:(a,b)=>(km(a)??9999)-(km(b)??9999),new:(a,b)=>b.created-a.created,price:(a,b)=>a.price-b.price,qty:(a,b)=>b.left-a.left,gj:(a,b)=>a.price/heat(a.crop)-b.price/heat(b.crop)};
+  return open.filter(l=>(!c||l.crop===c)&&(!d||l.district===d)&&(!p||l.price<=p)&&(!q||l.left>=q)&&(!r||(km(l)!==null&&km(l)<=r))).sort(by[s]);
+}
+function lcard(l){
+  const g=grade(l),k=km(l),kg=l.done?num(l.qtyKg):l.left;
+  return `<article class="card listing${l.done?" done":""}">
+    <div class="tags">${tag("g"+g,GL[g])}${tag("",esc(l.form))}${l.sample?tag("sample","Sample"):""}${l.owner===me?tag("pending","Your listing"):""}${l.done?tag("booked","Booked"):""}</div>
+    <h3>${esc(crop(l.crop).n)}</h3>
+    <div><span class="price">Rs. ${fmt(num(l.price),2)}</span> <span class="note">per kg</span></div>
+    <dl class="facts"><dt>Farmer</dt><dd>${esc(l.farmer)}</dd><dt>Location</dt><dd>${place(l)}</dd><dt>Weight</dt><dd>${fmt(kg)} kg</dd><dt>Distance</dt><dd>${k===null?"Unknown":k+" km"}</dd><dt>CO₂ offset potential</dt><dd>${fmt(offsetKg(l.crop,kg))} kg CO₂e</dd><dt>Cost of heat</dt><dd>${rs(num(l.price)*1000/heat(l.crop))}/GJ</dd><dt>Ready from</dt><dd>${esc(l.ready)}</dd><dt>Farmer phone</dt><dd>${l.phone?`<a href="tel:${esc(String(l.phone).replace(/[^\d+]/g,""))}">${esc(l.phone)}</a>`:"Not provided"}</dd><dt>Seller status</dt><dd>${esc(fprof(l).badge)}</dd></dl>
+    ${l.done?'<button type="button" class="btn btn-line" disabled>Booked</button>':`<div class="actions"><button type="button" class="btn btn-green" data-bk="l:${esc(l.id)}">Book Pickup</button><button type="button" class="btn btn-line" data-act="order" data-id="${esc(l.id)}">Make an offer</button><button type="button" class="btn btn-line" data-act="fprof" data-id="${esc(l.id)}">View Farmer Profile</button></div>`}</article>`;
+}
+function mkC(d,g){
+  const ds=g.map(km);let route=ds[0];for(let i=1;i<ds.length;i++)route+=Math.abs(ds[i]-ds[i-1])+3;route+=ds[ds.length-1];
+  const sep=ds.reduce((a,x)=>a+2*x,0);
+  return{items:g,district:d,id:g.map(l=>l.id).join("+"),kg:g.reduce((a,l)=>a+l.left,0),pay:g.reduce((a,l)=>a+l.left*num(l.price),0),co2:g.reduce((a,l)=>a+offsetKg(l.crop,l.left),0),sep,route:Math.round(route),saved:Math.max(0,Math.round(sep-route))};
+}
+function buildClusters(list){
+  const by={},out=[];
+  list.filter(l=>l.owner!==me&&l.left<=SMALL&&km(l)!==null).forEach(l=>(by[l.district]=by[l.district]||[]).push(l));
+  Object.keys(by).sort().forEach(d=>{
+    let rest=by[d].sort((a,b)=>km(a)-km(b));
+    while(rest.length>=3){
+      const g=[];let w=0;
+      for(const l of rest)if(g.length<5&&w+l.left<=TRUCK){g.push(l);w+=l.left}
+      if(g.length<3)break;
+      rest=rest.filter(l=>!g.includes(l));out.push(mkC(d,g));
+    }
+  });
+  return out.sort((a,b)=>b.kg-a.kg);
+}
+const ccard=c=>`<article class="card cluster"><div class="tags">${tag("eff","Single route pickup")}${tag("",c.items.length+" farms")}</div>
+  <h3>Truckload Pickup Cluster · ${esc(c.district)}</h3>
+  <div class="mini"><div><span class="big">${fmt(c.kg/1000,2)} t</span><span class="note">combined weight</span></div><div><span class="big">${rs(c.pay)}</span><span class="note">total payout</span></div></div>
+  <p class="note"><b>${c.saved?"Saves "+c.saved+" km":"One round trip"}</b>: ${c.route} km in one route instead of ${c.sep} km in ${c.items.length} trips${c.saved?`, about ${fmt(c.saved*TRKG)} kg CO₂ less from the truck`:""}.</p>
+  <ul class="stops">${c.items.map(l=>`<li>${esc(l.farmer)}, ${place(l)} · ${esc(crop(l.crop).n)} · ${fmt(l.left)} kg · ${km(l)} km</li>`).join("")}</ul>
+  <p class="note">About ${fmt(c.co2)} kg CO₂e offset potential · ${Math.round(c.kg/TRUCK*100)}% of a 5 t truck</p>
+  <button type="button" class="btn btn-amber" data-bk="c:${esc(c.id)}">Book Full Cluster Pickup</button></article>`;
+function mkt(list){
+  $("mktImpact").innerHTML=statCards(true);
+  if(!bundled){$("clusters").innerHTML="";return}
+  clusters=buildClusters(list);
+  $("clusters").innerHTML=clusters.length?clusters.map(ccard).join(""):empty("No district has 3 or more small farms matching your filters. Widen the distance radius or lower the minimum quantity.");
+}
+
+function impact(){
+  $("impactStats").innerHTML=statCards();
+  const tn=o=>num(o.qtyKg)/1000,when=o=>o.agreed||o.created||0;
+  const rec=[...sold()].sort((a,b)=>when(a)-when(b)).slice(-8);
+  const mx=Math.max(...rec.map(o=>burnE(o.crop,tn(o))),0);
+  $("cmp").innerHTML=mx?`<div class="cmpwrap"><div class="cmp" style="--n:${rec.length}">${rec.map(o=>{const b=burnE(o.crop,tn(o)),k=pathE(o.crop,tn(o));
+    return `<div class="grp" title="${esc(crop(o.crop).n)}: burning ${fmt(b,2)} t, KrishiCycle ${fmt(k,2)} t CO₂e"><div class="bars"><i class="bb" style="height:${b/mx*100}%"></i><i class="kb" style="height:${Math.max(k/mx*100,1)}%"></i></div><span class="lb">${esc(crop(o.crop).n)}<br>${fmtD(when(o),1)}</span><span class="vl"><b>${fmt(b,1)}</b> vs ${fmt(k,1)}</span></div>`}).join("")}</div></div>`:empty("Booked sales will appear here.");
+  const B=rec.reduce((a,o)=>a+burnE(o.crop,tn(o)),0),K=rec.reduce((a,o)=>a+pathE(o.crop,tn(o)),0);
+  $("cmpNote").textContent=mx?`Across these ${rec.length} sales, burning would emit about ${fmt(B,1)} t CO₂e; the conversion route emits about ${fmt(K,1)} t. Net avoided: ${fmt(B-K,1)} t.`:"";
+  const bs=batches();
+  $("batchList").innerHTML=bs.length?bs.map(b=>`<div class="row"><div><b>${esc(b.id)}</b><div class="note">${fmtD(b.when)} · ${esc(b.buyer)} · ${b.farms.length} farm${b.farms.length>1?"s":""}, ${esc(b.districts.join(", "))} · ${fmt(b.t,2)} t · ${fmt(b.c,2)} t CO₂e avoided</div></div><div class="actions"><button type="button" class="btn btn-green btn-sm" data-cert="${esc(b.id)}">View Sustainability Report</button></div></div>`).join(""):empty("Book a pickup in the marketplace and its certificate will appear here.");
+  calc();
+}
+function calc(){
+  const k=$("cCrop").value,t=num($("cTons").value),c=co2(k,t);
+  $("calcOut").innerHTML=`<div class="big">${fmt(c,1)} t CO₂e prevented</div><p class="note">Replaces ${fmt(coalT(k,t),1)} t of coal.</p><p class="note">${fmt(t*heat(k))} GJ of heat from ${fmt(t,1)} tons of ${crop(k).n.toLowerCase()}${crop(k).assumed?" (assumed factors)":""}.</p>`;
+}
+
+/* farmer form */
+let estKg=0;
+function estimate(){
+  const c=crop($("crop").value),a=num($("land").value),u=UNITS[$("landUnit").value],ha=a*u[1]/10000;
+  estKg=Math.round(ha*c.y[+$("region").value]*c.rpr*c.col);
+  $("useEstimate").hidden=!estKg;
+  $("estimate").textContent=estKg?`About ${fmt(estKg)} kg of ${c.n.toLowerCase()} from ${fmt(a,2)} ${u[0]} (${fmt(a*u[1])} m²), assuming ${Math.round(c.col*100)}% is collected${c.assumed?". This crop uses assumed factors":""}.`:"Enter your land area to see roughly how much residue it yields.";
+}
+function earn(){$("earn").textContent=rs(num($("qty").value)*num($("qtyUnit").value)*num($("price").value))}
+["crop","land","landUnit","region"].forEach(i=>$(i).addEventListener("input",estimate));
+["qty","qtyUnit","price"].forEach(i=>$(i).addEventListener("input",earn));
+$("crop").addEventListener("change",()=>$("price").placeholder="e.g. "+crop($("crop").value).price);
+$("useEstimate").onclick=()=>{$("qty").value=estKg;$("qtyUnit").value="1";earn()};
+$("listForm").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const kg=num($("qty").value)*num($("qtyUnit").value),price=num($("price").value);
+  if(!kg||!price||!$("district").value.trim()||!$("fname").value.trim())return toast("Add quantity, price, district and your name.");
+  $("publishBtn").disabled=true;
+  const ok=await save("listings",newId(),{owner:me,crop:$("crop").value,qtyKg:kg,price,district:$("district").value.trim(),ready:$("ready").value,farmer:$("fname").value.trim(),phone:$("phone").value.trim()||phoneOf(),form:$("form").value,grade:$("gradeSel").value,created:Date.now()});
+  $("publishBtn").disabled=false;
+  if(ok){["qty","price","land"].forEach(i=>$(i).value="");$("gradeSel").value="A";$("qNote").textContent="";$("pv").hidden=true;earn();estimate();qsum();toast("Listing published. Buyers can see it now.")}
+});
+
+/* quick listing: photo and chat modes fill the form below */
+const GR={A:["Grade A Dry",1],B:["Grade B Semi-Dry",.85]};
+const DIS=["Jhapa","Morang","Sunsari","Siraha","Dhanusha","Sarlahi","Rautahat","Bara","Parsa","Chitwan","Nawalparasi","Rupandehi","Kapilvastu","Dang","Banke","Bardiya","Kailali","Kanchanpur","Kavrepalanchok","Bhaktapur","Lalitpur","Kathmandu","Kaski"];
+const DNP=[["झापा","Jhapa"],["मोरङ","Morang"],["सुनसरी","Sunsari"],["सिराहा","Siraha"],["धनुषा","Dhanusha"],["सर्लाही","Sarlahi"],["रौतहट","Rautahat"],["बारा","Bara"],["पर्सा","Parsa"],["चितवन","Chitwan"],["नवलपरासी","Nawalparasi"],["रुपन्देही","Rupandehi"],["कपिलवस्तु","Kapilvastu"],["दाङ","Dang"],["बाँके","Banke"],["बर्दिया","Bardiya"],["कैलाली","Kailali"],["कञ्चनपुर","Kanchanpur"],["काभ्रेपलाञ्चोक","Kavrepalanchok"],["काभ्रे","Kavrepalanchok"],["भक्तपुर","Bhaktapur"],["ललितपुर","Lalitpur"],["काठमाडौं","Kathmandu"],["कास्की","Kaski"]];
+/* Whole-word match (plus common Nepali suffixes like "ma", "ko") so "bara" or "dang" inside longer words don't match. */
+const SUF="(?:ma|mai|ko|bata|dekhi)?",SUFN="(?:मा|मै|को|बाट|देखि)?";
+const DRX=[...DIS.map(d=>[new RegExp("(?:^|[^a-z])"+d.toLowerCase()+SUF+"(?![a-z])"),d]),...DNP.map(([n,d])=>[new RegExp("(?:^|[^\\u0900-\\u097F])"+n+SUFN+"(?![\\u0900-\\u097F])"),d])];
+const districtOf=t=>{let best=null;for(const [rx,d] of DRX){const m=rx.exec(t);if(m&&(!best||m.index<best.i))best={i:m.index,d}}return best?best.d:""};
+const HILLS=["Kavrepalanchok","Bhaktapur","Lalitpur","Kathmandu","Kaski"];
+const CROP_RX=[[/(?:(?:gahu|wheat|गहुँ|गहु).*(?:husk|bhus|chaff|भुस)|(?:husk|bhus|भुस).*(?:gahu|wheat|गहुँ|गहु))/,"wheat_husk"],[/bagas|बगास/,"cane_bagasse"],[/\b(?:gahu|wheat)|गहुँ|गहु/,"wheat_straw"],[/\b(?:cobs?|khoya|bhutta)|भुट्टा/,"maize_cob"],[/\b(?:makai|maize|corn)|मकै/,"maize_stalk"],[/\b(?:ukhu|cane|bagas)|उखु|बगास/,"cane_trash"],[/\b(?:tori|sarsyun|mustard)|तोरी|सरसुँ/,"mustard"],[/\b(?:husk|bhus|kuhro|kundo)|भुस|कुँडो/,"rice_husk"],[/\b(?:dhan|paral|paddy|rice|pual)|पराल|धान/,"rice_straw"],[/\bstalks?\b/,"maize_stalk"],[/\bstraw/,"rice_straw"]];
+const cropOf=t=>{t=t.toLowerCase();const m=CROP_RX.find(r=>r[0].test(t));return m?m[1]:null};
+function qsum(){
+const kg=num($("qty").value)*num($("qtyUnit").value),pr=num($("price").value),c=$("crop").value,g=$("gradeSel").value;
+$("qOut").hidden=!(kg&&pr);if(!(kg&&pr))return;
+if(!$("qName").value&&$("fname").value)$("qName").value=$("fname").value;
+$("qChips").innerHTML=`<span>${esc(crop(c).n)}</span><span>${fmt(kg)} kg</span><span class="g">${(GR[g]||GR.A)[0]}</span><span>Rs. ${fmt(pr,1)}/kg</span>${$("district").value?`<span>${esc($("district").value)}</span>`:""}`;
+$("qPay").textContent=rs(kg*pr);$("qSmoke").textContent=fmt(co2(c,kg/1000,false)*1000)+" kg CO₂";
+}
+function fillQ(c,g,kg,dist,note,reg){
+$("gradeSel").value=g;$("crop").value=c;$("qty").value=Math.round(kg);$("qtyUnit").value="1";
+$("price").value=Math.round(crop(c).price*GR[g][1]*10)/10;
+if(dist)$("district").value=dist;
+if(reg!==undefined)$("region").value=String(reg);
+if(!$("ready").value)$("ready").value=day(new Date());
+$("form").value=c==="rice_husk"||c==="maize_cob"?"Bagged":"Loose";
+earn();estimate();qsum();$("qNote").textContent=note;
+}
+const IMG={rice_straw:["Rice Straw Pile",["#D9B44A","#C99A2E","#E8C766"],"#8A6B3A","A",850,"mound"],maize_stalk:["Dry Maize Stalks",["#B89B5E","#A58645","#CDB57A"],"#9CC3D5","A",620,"stalks"],cane_bagasse:["Sugarcane Bagasse",["#C9B58A","#B8A274","#8C7B55"],"#7A6A4A","B",1200,"mound"]};
+function art(k){
+  const [,cols,bg,,,kind]=IMG[k];let x=k.length*7919;const r=()=>(x=(x*16807)%2147483647)/2147483647;let o="";
+  if(kind==="stalks"){for(let i=0;i<70;i++){const px=40+r()*320,l=120+r()*90,t=(r()-.5)*40;o+=`<line x1="${px}" y1="270" x2="${px+t}" y2="${270-l}" stroke="${cols[i%3]}" stroke-width="${3+r()*3}"/><path d="M${px+t/2} ${230-l/2}q30 -14 50 6" stroke="${cols[2]}" fill="none" stroke-width="2"/>`}}
+  else{for(let i=0;i<340;i++){const a=r()*6.28,d=Math.sqrt(r()),px=200+Math.cos(a)*d*150,py=235+Math.sin(a)*d*65-(1-d)*20,an=(r()-.5)*2.6,l=18+r()*26;o+=`<line x1="${px}" y1="${py}" x2="${px+Math.cos(an)*l}" y2="${py+Math.sin(an)*l*.5}" stroke="${cols[Math.floor(r()*3)]}" stroke-width="${2+r()*2}" stroke-linecap="round"/>`}}
+  return "data:image/svg+xml,"+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect width="400" height="300" fill="${kind==="stalks"?bg:"#CFE3EE"}"/><rect y="215" width="400" height="85" fill="${kind==="stalks"?"#8A7A4A":bg}"/>${o}</svg>`);
+}
+$("samples").innerHTML=Object.keys(IMG).map(k=>`<button type="button" data-k="${k}"><img src="${art(k)}" alt=""><span>${IMG[k][0]}</span></button>`).join("");
+function analyze(src,fixed,name){
+const n=analyze.n=(analyze.n||0)+1;
+const fail=()=>{if(n!==analyze.n)return;$("pv").hidden=true;$("qNote").textContent="Couldn’t read that photo. HEIC and some other formats don’t work here. Try a JPG or PNG, or use Quick Chat."};
+$("pv").src=src;$("pv").hidden=false;$("qNote").textContent="Analyzing photo…";
+const im=new Image();im.onerror=fail;
+im.onload=()=>setTimeout(()=>{
+if(n!==analyze.n)return;
+try{
+let c,g,kg;
+if(fixed){[,,,g,kg]=IMG[fixed];c=fixed}
+else{
+const cv=document.createElement("canvas");cv.width=cv.height=32;const cx=cv.getContext("2d");cx.drawImage(im,0,0,32,32);
+const d=cx.getImageData(0,0,32,32).data;let R=0,G=0,B=0,h=7;
+for(let i=0;i<d.length;i+=4){R+=d[i];G+=d[i+1];B+=d[i+2];h=(h*31+d[i]+d[i+2])>>>0}
+const px=d.length/4;R/=px;G/=px;B/=px;const br=(R+G+B)/3;
+c=cropOf(name||"")||(G>R*1.02&&G>B?"maize_stalk":R-B>60&&R>150?"rice_straw":Math.max(R,G,B)-Math.min(R,G,B)<45&&br>140?"cane_bagasse":"maize_stalk");
+g=G>R*.98||br<95?"B":"A";kg=400+h%1000;kg=Math.round(kg/10)*10;
+}
+fillQ(c,g,kg,"",`Demo estimate from the photo (no vision API key set). Weight is a rough guess from the pile, so adjust it if you know better.`);
+}catch(err){console.error(err);fail()}
+},700);
+im.src=src;
+}
+$("samples").onclick=e=>{const b=e.target.closest("button");if(b)analyze(art(b.dataset.k),b.dataset.k)};
+const rd=f=>{if(!f||!f.type.startsWith("image/"))return toast("Choose an image file.");const r=new FileReader();r.onload=()=>analyze(r.result,null,f.name);r.onerror=()=>toast("Couldn’t read that file.");r.readAsDataURL(f)};
+$("qFile").onchange=e=>rd(e.target.files[0]);
+const dz=$("drop");
+["dragenter","dragover"].forEach(v=>dz.addEventListener(v,e=>{e.preventDefault();dz.classList.add("over")}));
+["dragleave","drop"].forEach(v=>dz.addEventListener(v,e=>{e.preventDefault();dz.classList.remove("over")}));
+dz.addEventListener("drop",e=>rd(e.dataTransfer.files[0]));
+function parseQ(raw){
+const t=raw.replace(/[०-९]/g,d=>"०१२३४५६७८९".indexOf(d)).replace(/\d{1,3}(?:,\d{2,3})+(?!\d)/g,m=>m.replace(/,/g,"")).toLowerCase(); // "1,000" -> "1000"
+const c=cropOf(t);if(!c)return "I couldn’t tell which crop residue this is. Try words like paral, makai stalks, husk or bagasse.";
+const dist=districtOf(t);
+const g=/\bwet|\bsemi|geelo|bhijeko|भिजेको|ओसिलो/.test(t)?"B":"A";
+const m=t.match(/(?:^|[^\d.])(\d+(?:\.\d+)?)\s*(kg|kilograms?|kilos?|किलो|tonnes?|tons?|mt|टन|quintals?|क्विन्टल)(?![a-z])/);
+const l=t.match(/(?:^|[^\d.])(\d+(?:\.\d+)?)\s*(ropani|ropni|रोपनी|bigha|बिघा|kattha|katha|कठ्ठा|hectares?|ha)(?![a-z])/);
+const terai=/terai|tarai|तराई/.test(t),hill=/pahad|pahar|\bhills?\b|पहाड/.test(t);
+const reg=terai?0:(hill||HILLS.includes(dist))?1:dist?0:undefined; // also sets the Region select
+let kg,note;
+if(m){const u=/ton|mt|टन/.test(m[2])?1000:/quin|क्वि/.test(m[2])?100:1;kg=+m[1]*u;note=`Read ${fmt(kg)} kg from your message.`}
+else if(l){const k=/rop|रोप/.test(l[2])?"ropani":/bigha|बिघा/.test(l[2])?"bigha":/katt|kath|कठ्ठा/.test(l[2])?"kattha":"ha";
+const r=reg||0,cc=crop(c),u=UNITS[k];
+kg=Math.round(+l[1]*u[1]/10000*cc.y[r]*cc.rpr*cc.col);note=`${l[1]} ${u[0]} of ${cc.n.toLowerCase()} gives about ${fmt(kg)} kg using typical yields${r?" for the hills":" for the Terai"}.`}
+else return "Add a weight (like 800 kg) or a land area (like 5 ropani) so we can work out the quantity.";
+fillQ(c,g,kg,dist,note+(dist?"":" Add your district below."),reg);return "";
+}
+$("qGo").onclick=()=>{const e=parseQ($("qText").value);if(e){$("qNote").textContent=e}};
+document.querySelector(".ex").onclick=e=>{const b=e.target.closest("button");if(b){$("qText").value=b.dataset.t;$("qGo").click()}};
+function mode(chat){$("qSnap").hidden=chat;$("qChat").hidden=!chat;$("tSnap").setAttribute("aria-selected",String(!chat));$("tChat").setAttribute("aria-selected",String(chat));$("tSnap").tabIndex=chat?-1:0;$("tChat").tabIndex=chat?0:-1;$("qNote").textContent=""}
+$("tSnap").onclick=()=>mode(false);$("tChat").onclick=()=>mode(true);
+const tabBtns=[$("tSnap"),$("tChat")];
+tabBtns.forEach(b=>b.addEventListener("keydown",e=>{
+if(!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;e.preventDefault();
+const i=e.key==="Home"?0:e.key==="End"?1:(tabBtns.indexOf(b)+(e.key==="ArrowRight"?1:-1)+2)%2;
+mode(i===1);tabBtns[i].focus()}));
+["crop","qty","qtyUnit","price","district","gradeSel"].forEach(i=>$(i).addEventListener("input",qsum));
+$("qName").oninput=()=>$("fname").value=$("qName").value;$("fname").addEventListener("input",()=>$("qName").value=$("fname").value);
+$("qPub").onclick=()=>{
+const nm=$("qName").value.trim();
+if(!nm){toast("Add your name or cooperative first.");$("qName").focus();return}
+$("fname").value=nm;
+const f=$("listForm");
+if(!f.checkValidity()){const bad=f.querySelector(":invalid");toast("Finish the highlighted field in the form below.");bad.scrollIntoView({block:"center"});bad.focus();return}
+f.requestSubmit()};
+
+/* orders */
+const total=()=>$("oTotal").textContent=rs(num($("oQty").value)*num($("oPrice").value));
+$("oQty").oninput=$("oPrice").oninput=total;
+$("oCancel").onclick=()=>$("orderDlg").close();
+$("orderForm").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const l=orderTarget,kg=num($("oQty").value);
+  if(!l)return;
+  if(kg>left(l))return toast(`Only ${fmt(left(l))} kg is left on this listing.`);
+  const ok=await save("orders",newId(),{listing:l.id,crop:l.crop,qtyKg:kg,price:num($("oPrice").value),buyer:$("bName").value.trim(),type:$("bType").value,note:$("oNote").value.trim(),buyerId:me,fac,status:"pending",created:Date.now()},{local:isSampleListing(l.id)});
+  if(ok){$("orderDlg").close();toast("Request sent. Track it under My supply requests.")}
+});
+
+document.addEventListener("click",async e=>{
+  const go=e.target.closest("[data-go]");if(go){enterAs(go.dataset.go);return}
+  const b=e.target.closest("[data-act]");if(!b)return;
+  const {act:a,id}=b.dataset;
+  if(a==="fprof"){const l=allL().find(x=>x.id===id);if(l)profile(l);return}
+  if(a==="route"){const o=allO().find(x=>x.id===id),l=o&&allL().find(x=>x.id===o.listing);if(!l)return toast("That listing was removed.");showRoute([{l,kg:num(o.qtyKg),price:num(o.price)}],o.fac||fac,role,role==="farmer"?"Route & profit":"Route & receipt");return}
+  if(a==="order"){
+    const l=allL().find(x=>x.id===id);if(!l)return;
+    if(l.owner===me)return toast("This is your own listing.");
+    orderTarget=l;setRole("buyer",true);
+    $("orderFor").textContent=`${crop(l.crop).n} from ${l.farmer}, ${l.district}. ${fmt(left(l))} kg available.`;
+    $("oQty").value=left(l);$("oQty").max=left(l);$("oPrice").value=l.price;$("oNote").value="";total();$("orderDlg").showModal();return;
+  }
+  if(a==="remove"){
+const own=listings.find(x=>x.id===id);
+if(!own||own.owner!==me)return toast("You can only remove your own listings.");
+if(armed.id===id){clearTimeout(armed.t);armed={id:null,t:0};
+if(await remove("listings",id))toast("Listing removed.");
+render();
+}else{
+clearTimeout(armed.t);armed={id,t:setTimeout(()=>{armed={id:null,t:0};render()},4000)};
+render();
+const nb=document.querySelector(`[data-act="remove"][data-id="${CSS.escape(id)}"]`);if(nb)nb.focus();
+}
+return;
+}
+const o=allOrders().find(x=>x.id===id);if(!o)return;
+const status={accept:"accepted",decline:"declined",deliver:"delivered",cancel:"cancelled"}[a];if(!status)return;
+const FROM={accept:["pending"],decline:["pending"],deliver:["accepted"],cancel:["pending"]};
+const l=allL().find(x=>x.id===o.listing),isLocal=localOrders.some(x=>x.id===id);
+/* Client-side guards only. The shared database's own rules must enforce ownership for this to be secure. */
+const farmerSide=a!=="cancel";
+const mayAct=farmerSide?!!l&&(l.owner===me||(l.sample&&isLocal&&o.buyerId===me&&a==="accept")):o.buyerId===me;
+if(!mayAct)return toast(farmerSide?"Only the farmer who listed this residue can do that.":"Only the buyer who sent this request can cancel it.");
+if(!FROM[a].includes(o.status))return toast("This request was just updated. Check its current status.");
+if(a==="accept"&&(!l||num(o.qtyKg)>left(l)))return toast("Not enough residue left to accept this request.");
+b.disabled=true;
+const ok=await save("orders",id,{status,...(a==="accept"?{agreed:Date.now()}:{})},{local:isLocal,patch:true});
+if(ok)toast("Request "+status+".");else b.disabled=false;
+});
+
+/* booking: a confirmed booking is an accepted order, so the Climate Impact numbers pick it up */
+function slotList(items){
+  const rd=items.reduce((a,l)=>Math.max(a,Date.parse(l.ready)||0),0),d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+1);if(rd>d.getTime())d.setTime(rd);
+  const out=[];for(let i=0;i<3;i++){const x=new Date(d);x.setDate(x.getDate()+i);const t=x.toLocaleDateString("en",{weekday:"short",day:"numeric",month:"short"});out.push(t+", 8:00–11:00 am",t+", 1:00–4:00 pm")}
+  return out;
+}
+function openBook(key){
+  let items,cl=key[0]==="c",c;
+  if(cl){c=clusters.find(x=>x.id===key.slice(2));if(!c)return toast("That cluster changed. Bundle again to refresh it.");items=c.items}
+  else{const l=allL().map(x=>({...x,left:left(x)})).find(x=>x.id===key.slice(2));if(!l||l.left<=0)return toast("This listing is no longer available.");if(l.owner===me)return toast("This is your own listing.");items=[l]}
+  const kg=items.reduce((a,l)=>a+l.left,0),pay=items.reduce((a,l)=>a+l.left*num(l.price),0),ct=items.reduce((a,l)=>a+co2(l.crop,l.left/1000,true),0);
+  const rk=cl?c.route:2*(km(items[0])??0),hrs=Math.max(.5,Math.round(rk/30*2)/2),cert="KC-"+new Date().getFullYear()+"-"+newId().slice(-6).toUpperCase();
+  job={items,cl,kg,pay,ct,cert,id:cl?c.id:""};
+  $("bookForm").innerHTML=`<div class="full"><h3>${cl?"Book full cluster pickup":"Book pickup"}</h3><p class="note">${items.length} farm${items.length>1?"s":""} · ${fmt(kg)} kg · ${rs(pay)} to farmers at asking prices</p></div>
+  <label class="full">Pickup window<select id="bSlot">${slotList(items).map(t=>`<option>${esc(t)}</option>`).join("")}</select></label>
+  <label>Your company<input id="bCo" required maxlength="60" value="${esc(store("kc-co")||"")}"></label>
+  <label>Industry<select id="bTy"><option>Brick kiln</option><option>Pellet manufacturer</option><option>Biofuel plant</option></select></label>
+  <div class="full card" style="padding:12px"><h3 style="font-size:1rem;margin-bottom:6px">Transport route: ${rk} km round trip, about ${hrs} h driving</h3>
+    <ol class="stops"><li>Your facility, ${esc(fac)} district</li>${items.map(l=>`<li>${esc(l.farmer)}, ${place(l)} (${fmt(l.left)} kg, ${km(l)} km from facility)</li>`).join("")}<li>Back to your facility to unload</li></ol></div>
+  <div class="full cert"><div class="note">Climate impact certificate preview</div><div class="big">${fmt(ct,2)} t CO₂e prevented</div>
+    <p class="note">${tons(kg)} of residue used as fuel instead of burned in the field or replacing coal, from ${items.length} farm${items.length>1?"s":""}.<br>Certificate ID ${esc(cert)} · issued to your company on confirmation</p></div>
+  <button type="button" class="btn btn-line" id="bkCancel">Close</button><button type="submit" class="btn btn-amber">Confirm booking</button>`;
+  $("bookDlg").showModal();
+}
+$("bookForm").addEventListener("submit",async e=>{
+  e.preventDefault();if(!job)return;
+  const co=$("bCo").value.trim(),ty=$("bTy").value,slot=$("bSlot").value,j=job;
+  if(!co)return toast("Add your company name.");
+  if(j.items.some(l=>{const cur=allL().find(x=>x.id===l.id);return !cur||left(cur)<l.left}))return toast("One of these listings was just taken. Close this and bundle again.");
+  store("kc-co",co);const btn=e.target.querySelector("[type=submit]");btn.disabled=true;let ok=true;
+  for(const l of j.items){
+    ok=await save("orders",newId(),{listing:l.id,crop:l.crop,qtyKg:l.left,price:num(l.price),buyer:co,type:ty,note:"Booked pickup: "+slot,buyerId:me,status:"accepted",agreed:Date.now(),created:Date.now(),slot,cert:j.cert,bundle:j.id,fac},{local:isSampleListing(l.id)});
+    if(!ok)break;
+  }
+  btn.disabled=false;if(!ok)return;
+  $("bookDlg").close();job=null;showRoute(j.items.map(l=>({l,kg:l.left,price:num(l.price)})),fac,"buyer","Booking confirmed · "+j.cert);
+  const p=$("mktImpact");p.classList.add("pulse");setTimeout(()=>p.classList.remove("pulse"),1400);
+  toast(`Booked ${j.items.length} farm${j.items.length>1?"s":""}. Certificate ${j.cert} added ${fmt(j.ct,2)} t CO₂e to Climate Impact.`);
+});
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-bk]");
+  if(b){setRole("buyer",true);openBook(b.dataset.bk);return}
+  if(e.target.id==="bundleBtn"){bundled=true;render();if(!clusters.length)toast("No clusters found for these filters.")}
+  if(e.target.id==="bkCancel")$("bookDlg").close();
+});
+$("fFac").innerHTML=Object.keys(GEO).sort().map(d=>`<option>${d}</option>`).join("");$("fFac").value=fac;
+$("fFac").addEventListener("input",()=>{fac=$("fFac").value;store("kc-fac",fac);render()});
+$("fRad").addEventListener("input",render);
+
+/* navigation and role */
+/* ---- login (demo: profile kept in localStorage), role access, navigation ---- */
+const ACCESS={farmer:["home","sell","impact","about"],buyer:["home","market","impact","about"]};
+const ALL=["auth","home","sell","market","impact","about"];
+const DEMO={farmer:{name:"Sita Tamang Kisan Cooperative",contact:"+977-9845012345",district:"Chitwan",role:"farmer"},buyer:{name:"Birgunj Green Kiln Pvt. Ltd.",contact:"+977-9801234567",district:"Parsa",role:"buyer"}};
+let user=null,amode="in";
+const PH=/^[+\d][\d\s-]{6,}$/,users=()=>{try{return JSON.parse(store("kc-users")||"{}")}catch(e){return{}}};
+const phoneOf=()=>PH.test(user&&user.contact||"")?user.contact:fakePhone(me);
+const home=r=>r==="farmer"?"#sell":"#market";
+function setRole(){} // role is fixed by the logged-in account
+function prefill(u){
+  if(u.role==="farmer"){$("fname").value=u.name;$("district").value=u.district||"";if(PH.test(u.contact))$("phone").value=u.contact}
+  else{store("kc-co",u.name);const g=Object.keys(GEO).find(x=>x.toLowerCase()===String(u.district).trim().toLowerCase());if(g){fac=g;store("kc-fac",g);$("fFac").value=g}}
+}
+function enter(u){
+  user=u;role=u.role;store("kc-user",JSON.stringify(u));
+  const all=users();all[u.role+":"+u.contact.toLowerCase()]=u;store("kc-users",JSON.stringify(all));
+  prefill(u);location.hash=home(role);route();render();
+}
+function enterAs(r){
+  if(user&&user.role===r){location.hash=home(r);return}
+  enter(Object.values(users()).find(u=>u.role===r)||DEMO[r]);
+}
+function logout(){user=null;role=null;store("kc-user","");location.hash="#auth";route();render()}
+function authMode(m){amode=m;$("tIn").setAttribute("aria-selected",m==="in");$("tUp").setAttribute("aria-selected",m==="up");document.querySelectorAll(".su").forEach(x=>x.hidden=m==="in");$("authGo").textContent=m==="in"?"Log In":"Create Account";}
+$("tIn").onclick=()=>authMode("in");$("tUp").onclick=()=>authMode("up");
+$("authForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const r=(document.querySelector('input[name="arole"]:checked')||{}).value,c=$("aContact").value.trim(),n=$("aName").value.trim(),d=$("aDist").value.trim();
+  if(!r)return toast("Choose Farmer or Buyer to continue.");
+  if(!c)return toast("Add your phone number or email.");
+  if(amode==="in"){const u=users()[r+":"+c.toLowerCase()];return u?enter(u):toast("No "+r+" account found for that contact. Use Sign Up first, or a Quick Demo button.")}
+  if(!n||!d)return toast("Add your name and district.");
+  enter({name:n,contact:c,district:d,role:r});
+});
+document.addEventListener("click",e=>{
+  const d=e.target.closest("[data-demo]");if(d)return enter(DEMO[d.dataset.demo]);
+  if(e.target.closest("#logout"))return logout();
+  const c=e.target.closest("[data-close]");if(c)c.closest("dialog").close();
+});
+function loadUser(){
+  try{user=JSON.parse(store("kc-user")||"null")}catch(e){user=null}
+  if(user&&!ACCESS[user.role])user=null;
+  role=user?user.role:null;if(user)prefill(user);
+}
+function route(){
+  const ok=user?ACCESS[role]:["auth"];let t=location.hash.slice(1);
+  if(!ok.includes(t)){t=user?home(role).slice(1):"auth";if(location.hash!=="#"+t){location.replace("#"+t);return}} // blocks #market for farmers and #sell for buyers
+  ALL.forEach(x=>$("v-"+x).hidden=x!==t);
+  document.querySelector("nav").hidden=!user;$("acct").hidden=!user;
+  if(user)$("badge").textContent="Account: "+(role==="farmer"?"Farmer":"Buyer");
+  $("homeMkt").hidden=role!=="buyer";
+  document.querySelectorAll("[data-tab]").forEach(a=>{a.hidden=!ok.includes(a.dataset.tab);a.toggleAttribute("aria-current",false)});
+  const cur=document.querySelector(`[data-tab="${t}"]`);if(cur)cur.setAttribute("aria-current","page");
+  scrollTo(0,0);
+}
+/* ---- farmer profile ---- */
+const fkey=l=>l.owner&&l.owner!=="sample"?l.owner:l.farmer;
+function fprof(l){
+  const mine=allL().filter(x=>fkey(x)===fkey(l)),open=mine.filter(x=>left(x)>0),dn=allO().filter(o=>o.status==="delivered"&&mine.some(x=>x.id===o.listing)).length;
+  return{total:mine.length,crops:[...new Set(open.map(x=>crop(x.crop).n))],badge:dn?`★ Reliable seller · ${dn} delivered`:l.sample?"✔ Verified farm":"New seller"};
+}
+function profile(l){
+  const p=fprof(l),tel=String(l.phone||"").replace(/[^\d+]/g,"");
+  $("profDlg").innerHTML=`<h3>${esc(l.farmer)}</h3><div class="tags" style="margin:8px 0">${tag("eff",esc(p.badge))}${l.sample?tag("sample","Sample"):""}</div>
+  <dl class="facts"><dt>Phone</dt><dd>${tel?`<a href="tel:${esc(tel)}">${esc(l.phone)}</a>`:"Not provided"}</dd><dt>District / municipality</dt><dd>${place(l)}</dd><dt>Total listings</dt><dd>${p.total}</dd><dt>Available crops</dt><dd>${p.crops.length?esc(p.crops.join(", ")):"None right now"}</dd><dt>Farm verification</dt><dd>${esc(p.badge)}</dd></dl>
+  <div class="actions" style="margin-top:14px">${tel?`<a class="btn btn-green" href="tel:${esc(tel)}">Call farmer</a>`:""}<button type="button" class="btn btn-line" data-close>Close</button></div>`;
+  $("profDlg").showModal();
+}
+/* ---- route & cost map: nearest-stop route over district centres, road-adjusted (x1.25) like the distances above ---- */
+const TRATE=35; // Rs. per truck-km, round trip (illustrative)
+const gp=d=>GEO[Object.keys(GEO).find(x=>x.toLowerCase()===String(d).trim().toLowerCase())]||GEO.Chitwan;
+function plan(items,facD){
+  const F=gp(facD),rest=[...items],ord=[],line=[F];let cur=F,k=0;
+  const leg=(a,b)=>{line.push([(a[0]+b[0])/2+(b[1]-a[1])*.08,(a[1]+b[1])/2-(b[0]-a[0])*.08],b);return Math.round(1.25*hav(a,b))};
+  while(rest.length){rest.sort((x,y)=>hav(cur,gp(x.l.district))-hav(cur,gp(y.l.district)));const s=rest.shift(),p=gp(s.l.district);k+=leg(cur,p)+(s.l.off??3+hash(s.l.id)%12);ord.push(s);cur=p}
+  k+=leg(cur,F);
+  const kg=items.reduce((a,s)=>a+s.kg,0),crp=items.reduce((a,s)=>a+s.kg*s.price,0),tr=Math.max(1,Math.ceil(kg/TRUCK)),m=Math.round(k/32*60);
+  return{ord,line,km:k,crp,tr,dc:Math.round(k*TRATE*tr),eta:Math.floor(m/60)+" h "+String(m%60).padStart(2,"0")+" min",F,facD};
+}
+const NEP="80.06,28.83 80.2,29.6 80.9,30.2 81.8,30.35 82.6,29.8 83.4,29.3 84,29.2 84.2,28.8 85,28.6 85.2,28.3 85.9,28.2 86.3,27.9 87,27.9 88.2,27.85 88.1,26.4 87.2,26.4 86,26.65 85,26.75 84,27.4 83.3,27.35 82.7,27.5 81.7,28.1 81,28.8 80.4,28.6";
+function svgMap(pts,line){
+  const X=o=>((o-79.8)/8.7*600).toFixed(1),Y=a=>((30.6-a)/4.5*320).toFixed(1),P=q=>X(q[1])+","+Y(q[0]);
+  const outline=NEP.split(" ").map(t=>{const [o,a]=t.split(",");return P([+a,+o])}).join(" ");
+  return `<svg viewBox="0 0 600 320" role="img" aria-label="Schematic route map of Nepal"><polygon points="${outline}" fill="#F8FAFC" stroke="#8FB3A1" stroke-width="2"/>${Object.values(GEO).map(g=>`<circle cx="${X(g[1])}" cy="${Y(g[0])}" r="2.5" fill="#9DB3A8"/>`).join("")}<polyline points="${line.map(P).join(" ")}" fill="none" stroke="#D97706" stroke-width="4" stroke-linejoin="round" stroke-dasharray="8 5"/>${pts.map(p=>{const [x,y]=P(p.ll).split(","),r=+x>430;return `<circle cx="${x}" cy="${y}" r="7" fill="${p.c}" stroke="#fff" stroke-width="2"/><text x="${+x+(r?-10:10)}" y="${+y-9}" text-anchor="${r?"end":"start"}" font-size="12" font-weight="700" fill="#10231B" stroke="#fff" stroke-width="3" paint-order="stroke">${esc(p.n)}</text>`}).join("")}<text x="10" y="312" font-size="11" fill="#4B5D55">Schematic map · district centres</text></svg>`;
+}
+function drawMap(el,pts,line){
+  if(window.L&&window.lfOK){try{
+    const m=L.map(el,{scrollWheelZoom:false});
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:12,attribution:"© OpenStreetMap"}).addTo(m);
+    L.polyline(line,{color:"#D97706",weight:4}).addTo(m);
+    pts.forEach(p=>L.circleMarker(p.ll,{radius:8,color:"#fff",weight:2,fillColor:p.c,fillOpacity:1}).addTo(m).bindTooltip(p.n,{permanent:true,direction:"top"}));
+    m.fitBounds(L.latLngBounds(line).pad(.3));setTimeout(()=>m.invalidateSize(),50);return}catch(e){console.error("Leaflet failed, using SVG map",e);el.className="rmap";el.innerHTML=""}}
+  el.innerHTML=svgMap(pts,line);
+}
+function showRoute(items,facD,view,title){
+  const p=plan(items,facD),B=view==="buyer",stops=[facD,...p.ord.map(s=>s.l.district),facD].map(esc).join(" → ");
+  $("routeBox").innerHTML=`<div><h3>${esc(title)}</h3><p class="note">${B?"Your facility":"Buyer's facility"}: ${esc(facD)} district · ${p.ord.length} pickup stop${p.ord.length>1?"s":""}</p></div>
+  <div class="rmap" id="rmap"></div>
+  <dl class="facts"><dt>Road distance (round trip)</dt><dd>${p.km} km</dd><dt>Estimated travel time</dt><dd>${p.eta}</dd><dt>Route</dt><dd>${stops}</dd></dl>
+  ${B?`<dl class="facts"><dt>Crop Cost</dt><dd>${rs(p.crp)}</dd><dt>Delivery Cost (${p.km} km × Rs. ${TRATE}/km × ${p.tr} truck${p.tr>1?"s":""})</dt><dd>${rs(p.dc)}</dd></dl><div class="earn"><span>Total Payable Amount (Crop + Delivery)</span><b>${rs(p.crp+p.dc)}</b></div>
+  <p class="note">Contact: ${p.ord.map(s=>esc(s.l.farmer)+(s.l.phone?" "+esc(s.l.phone):"")).join(" · ")}</p>`
+  :`<dl class="facts"><dt>Gross Crop Sale</dt><dd>${rs(p.crp)}</dd><dt>Platform / Handling Fee</dt><dd>Rs. 0 — Free for Farmers</dd></dl><div class="earn"><span>Total Net Profit Earned</span><b>${rs(p.crp)}</b></div><p class="note">The buyer pays for transport separately. Farm-gate pickup costs you nothing.</p>`}`;
+  if(!$("routeDlg").open)$("routeDlg").showModal();
+  drawMap($("rmap"),[{n:(B?"Your facility: ":"Buyer: ")+facD,ll:p.F,c:"#1B4332"},...p.ord.map(s=>({n:s.l.farmer+", "+s.l.district,ll:gp(s.l.district),c:"#D97706"}))],p.line);
+}
+addEventListener("hashchange",route);
+
+const cropOpts=Object.entries(CROPS).map(([k,c])=>`<option value="${k}">${c.n}</option>`).join("");
+$("crop").innerHTML=$("cCrop").innerHTML=cropOpts;
+$("fCrop").innerHTML='<option value="">All residues</option>'+cropOpts;
+$("landUnit").innerHTML=Object.entries(UNITS).map(([k,u])=>`<option value="${k}">${u[0]}</option>`).join("");
+$("ready").value=day(new Date());$("price").placeholder="e.g. 6";
+["fCrop","fDistrict","fPrice","fQty","fSort","sampleToggle"].forEach(i=>$(i).addEventListener("input",render));
+["cCrop","cTons"].forEach(i=>$(i).addEventListener("input",calc));
+$("csvBtn").onclick=async()=>{
+  const q=v=>{let s=String(v??"");if(/^[\s=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};
+  const rows=[["Residue","Available kg","Rs per kg","Rs per GJ","District","Ready from","Seller","Phone","Sample"],...filtered(allL().map(l=>({...l,left:left(l)})).filter(l=>l.left>0)).map(l=>[crop(l.crop).n,l.left,l.price,Math.round(l.price*1000/heat(l.crop)),l.district,l.ready,l.farmer,l.phone,l.sample?"yes":"no"])];
+  try{await downloads.save({filename:"krishicycle-supply.csv",data:"\uFEFF"+rows.map(r=>r.map(q).join(",")).join("\r\n")})}catch(e){toast("The file wasn't saved.")}
+};
+
+
+/* climate certificate */
+const fmtD=(t,short)=>new Date(t).toLocaleDateString("en-GB",short?{day:"numeric",month:"short"}:{day:"numeric",month:"short",year:"numeric"});
+function batches(){
+  const m=new Map();
+  sold().forEach(o=>{const id=o.cert||"KC-S-"+String(o.id).toUpperCase().slice(-6);let b=m.get(id);if(!b){b={id,orders:[],when:0};m.set(id,b)}b.orders.push(o);b.when=Math.max(b.when,o.agreed||o.created||0)});
+  return[...m.values()].map(b=>{const f=new Map(),cr=new Set();let kg=0,c=0,e=0,k=0,r=0,bu=0;
+    b.orders.forEach(o=>{const t=num(o.qtyKg)/1000,l=allL().find(x=>x.id===o.listing);kg+=num(o.qtyKg);c+=co2(o.crop,t);bu+=burnE(o.crop,t);k+=coalT(o.crop,t);r+=num(o.qtyKg)*num(o.price);cr.add(crop(o.crop).n);
+      f.set(o.listing,l?l.farmer+" ("+(l.muni?l.muni+", ":"")+l.district+")":"Listing since removed");});
+    const dist=[...new Set(b.orders.map(o=>{const l=allL().find(x=>x.id===o.listing);return l?l.district:null}).filter(Boolean))];
+    return{...b,t:kg/1000,c,burn:bu,coal:k,inc:r,farms:[...f.values()],districts:dist.length?dist:["—"],crops:[...cr],buyer:b.orders[0].buyer||"Buyer"}
+  }).sort((a,b)=>b.when-a.when);
+}
+function esg(b){
+  return `Batch ${b.id} moved ${fmt(b.t,1)} t of ${b.crops.join(" and ").toLowerCase()} from ${b.farms.length} farm${b.farms.length>1?"s":""} in ${b.districts.join(", ")} into fuel supply instead of the field fire. Estimated net avoided emissions are ${fmt(b.c,1)} t CO₂e, along with the smoke and black carbon that open burning releases near homes and farms, which supports SDG 13 (Climate Action) and SDG 3 (Health). The residue is expected to replace about ${fmt(b.coal,1)} t of coal, and ${rs(b.inc)} reaches farmers directly, supporting SDG 1 and SDG 8. For ESG reporting this is a Scope 3 reduction candidate. Figures are illustrative estimates and have not been independently verified.`;
+}
+const CERT_CSS=`.certp{font-family:Georgia,"Times New Roman",serif;color:#10231B;border:3px double #1B4332;border-radius:6px;padding:26px 28px;background:#fff;max-width:760px;margin:0 auto}
+.certp h2{font-family:inherit;text-align:center;font-size:1.7rem;color:#1B4332;margin:4px 0}.certp .k{text-align:center;letter-spacing:.18em;font-size:.78rem;color:#92500A;text-transform:uppercase}
+.certp .big{font-size:2.1rem;text-align:center;color:#1B4332;font-weight:700;margin:12px 0 2px}.certp .sb{text-align:center;color:#4B5D55;font-size:.92rem}
+.certp table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.93rem}.certp td{padding:6px 4px;border-bottom:1px solid #DCE3E0;vertical-align:top}.certp td:first-child{width:36%;color:#4B5D55}
+.certp h3{font-family:inherit;font-size:1rem;color:#1B4332;margin:12px 0 4px}.certp p{font-size:.9rem;line-height:1.55;margin:0}.certp .ft{margin-top:14px;font-size:.75rem;color:#4B5D55;text-align:center}
+.certp .seal{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px;font-size:.8rem;color:#4B5D55}`;
+function certHTML(b){
+  const row=(a,v)=>`<tr><td>${a}</td><td>${v}</td></tr>`;
+  return `<div class="certp"><div class="k">KrishiCycle · Nepal</div><h2>AI Carbon Offset Certificate</h2><div class="sb">Certificate of crop-residue diversion from open-field burning</div>
+  <div class="big">${fmt(b.c,2)} t CO₂e</div><div class="sb">estimated emissions avoided</div>
+  <table>${row("Batch ID",esc(b.id))}${row("Issued to",esc(b.buyer))}${row("Date",fmtD(b.when))}${row("Residue",esc(b.crops.join(", ")))}${row("Total biomass",fmt(b.t,2)+" t ("+fmt(b.t*1000)+" kg)")}${row("Districts",esc(b.districts.join(", ")))}${row("Participating farms ("+b.farms.length+")",b.farms.map(esc).join("<br>"))}${row("Coal replaced (est.)",fmt(b.coal,1)+" t")}${row("Paid to farmers",rs(b.inc))}</table>
+  <h3>AI-generated ESG impact summary</h3><p>${esc(esg(b))}</p>
+  <div class="seal"><span>Method: dry tons × 1.45 t CO₂e (illustrative baseline)</span><span>Generated by KrishiCycle</span></div>
+  <div class="ft">This certificate is an estimate for sustainability reporting. It is not an audited or registered carbon credit.</div></div>`;
+}
+let certB=null;
+function openCert(id){
+  certB=batches().find(x=>x.id===id);if(!certB)return toast("That batch could not be found.");
+  $("certDlg").innerHTML=`<div class="noprint actions" style="justify-content:flex-end;margin-bottom:12px"><button type="button" class="btn btn-green btn-sm" data-cact="print">Print / Save as PDF</button><button type="button" class="btn btn-line btn-sm" data-cact="dl">Download</button><button type="button" class="btn btn-line btn-sm" data-cact="close">Close</button></div>${certHTML(certB)}`;
+  $("certDlg").showModal();
+}
+document.addEventListener("click",async e=>{
+  const v=e.target.closest("[data-cert]");if(v)return openCert(v.dataset.cert);
+  const a=e.target.closest("[data-cact]");if(!a||!certB)return;
+  if(a.dataset.cact==="close")$("certDlg").close();
+  else if(a.dataset.cact==="print")print();
+  else{const data=`<!doctype html><meta charset="utf-8"><title>${esc(certB.id)}</title><style>body{margin:24px}${CERT_CSS}</style>${certHTML(certB)}`,fn="krishicycle-certificate-"+certB.id+".html";
+    try{if(downloads)await downloads.save({filename:fn,data});else{const u=URL.createObjectURL(new Blob([data],{type:"text/html"})),l=document.createElement("a");l.href=u;l.download=fn;l.click();setTimeout(()=>URL.revokeObjectURL(u),2000)}}catch(x){toast("The file wasn't saved.")}}
+});
+document.head.insertAdjacentHTML("beforeend",`<style>${CERT_CSS}
+#certDlg{width:min(820px,calc(100vw - 24px));padding:16px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:.88rem;margin:8px 0}.legend i,.bars i{display:inline-block}.legend i{width:12px;height:12px;border-radius:3px;margin-right:6px}
+.bb{background:var(--bad)}.kb{background:var(--forest-2)}
+.cmpwrap{overflow-x:auto}.cmp{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:10px;min-width:calc(var(--n)*78px);padding-top:6px}
+.grp{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:.78rem;text-align:center}.bars{display:flex;align-items:flex-end;gap:4px;height:190px;width:100%;justify-content:center;border-bottom:1px solid #9FB0A8}
+.bars i{width:min(42%,26px);border-radius:3px 3px 0 0}.grp .lb{color:var(--muted);line-height:1.25}.grp .vl{font-variant-numeric:tabular-nums;font-size:.74rem}
+@media print{body>*:not(#certDlg){display:none!important}body::before{display:none}#certDlg{position:static;display:block;border:0;width:auto;max-height:none;overflow:visible;padding:0}#certDlg::backdrop{display:none}.noprint{display:none!important}}</style>`);
+
+/* reset demo */
+function resetUi(){
+  ["fCrop","fDistrict","fPrice","fQty"].forEach(i=>$(i).value="");
+  $("fSort").value="near";$("fRad").value="0";fac="Chitwan";$("fFac").value=fac;
+  try{localStorage.removeItem("kc-fac");localStorage.removeItem("kc-co")}catch(e){}
+  $("sampleToggle").checked=true;bundled=true;orderTarget=null;job=null;armed={id:null,t:0};
+  $("listForm").reset();$("ready").value=day(new Date());$("qText").value="";$("qName").value="";$("pv").hidden=true;$("qNote").textContent="";
+  mode(false);earn();estimate();qsum();
+}
+$("resetBtn").onclick=()=>$("resetDlg").showModal();
+$("resetNo").onclick=()=>$("resetDlg").close();
+$("resetGo").onclick=async()=>{
+  if(dbState==="loading")return toast("Still connecting to the shared marketplace. Try again in a moment.");
+  const btn=$("resetGo");btn.disabled=true;let fail=0;
+  if(db){for(const [col,arr] of [["orders",orders],["listings",listings]])for(const x of [...arr]){try{await db.doc(col+"/"+x.id).delete()}catch(e){console.error(e);fail++}}}
+  else{listings=[];orders=[]}
+  localOrders=[];resetUi();btn.disabled=false;$("resetDlg").close();
+  if(location.hash!=="#home")location.hash="#home";else route();
+  render();
+  toast(fail?`Reset done, but ${fail} entr${fail>1?"ies":"y"} couldn't be deleted (view-only access?).`:"Demo data reset.");
+};
+
+loadUser();route();render();
+
+(async()=>{
+const local=()=>{db=null;dbState="local";$("mode").textContent="Demo mode: your entries stay in this tab and are lost on reload."};
+if(!window.claude?.use){local();return}
+const wait=setTimeout(()=>$("mode").textContent="Still connecting to the shared marketplace…",10000);
+const tmo=(p,ms=20000)=>Promise.race([Promise.resolve(p),new Promise(r=>setTimeout(()=>r(null),ms))]);
+const use=n=>tmo(Promise.resolve().then(()=>claude.use(n)).catch(e=>{console.error("claude.use("+n+") failed",e);return null}));
+let d=null,user=null,dl=null,uid=null;
+try{[d,user,dl]=await Promise.all([use("db"),use("user"),use("downloads")])}catch(e){console.error(e)}
+try{uid=user?await tmo(Promise.resolve().then(()=>user.id()).catch(()=>null)):null}catch(e){console.error(e)}
+if(dl){downloads=dl;$("csvBtn").hidden=false}
+if(uid)me=String(uid); // settle identity before any write is allowed
+if(!d){clearTimeout(wait);local();render();return}
+db=d;dbState="ready";
+const VALID=new Set(["pending","accepted","declined","delivered","cancelled"]);
+const okL=x=>x&&typeof x==="object"&&x.id;
+const okO=x=>x&&typeof x==="object"&&x.id&&x.listing&&VALID.has(x.status);
+const watch=(col,set)=>db.collection(col).onSnapshot(s=>{
+set(s.docs.map(x=>({...x.data(),id:x.id})));
+if(!s.metadata.fromCache){clearTimeout(wait);$("mode").textContent="Connected. Listings and requests are shared live."}
+render();
+},()=>{clearTimeout(wait);$("mode").textContent="Lost connection to the shared marketplace. Reload to try again."});
+watch("listings",v=>listings=v.filter(okL));watch("orders",v=>orders=v.filter(okO));
+render();
+})();
+})();
+</script>
+
+</body></html>
