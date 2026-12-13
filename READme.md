@@ -83,7 +83,8 @@ flowchart TD
 
 ### 1. Role-Based Login & Workspace Separation
 
-> **[ADD IMAGE HERE: Paste `Screenshot 2026-12-13 150930.png` — The "Welcome to KrishiCycle" Login / Sign Up screen]**
+<img width="885" height="693" alt="Screenshot 2026-12-13 150930" src="https://github.com/user-attachments/assets/3f3cd2a3-8235-403a-a683-e345e53d3009" />
+
 
 * **Dedicated Onboarding:** Users register or log in by entering their Name/Cooperative/Company, Phone/Email, and District across Nepal, and selecting either **Farmer — Sell Crop Residue** or **Buyer — Industrial Biomass Buyer**.
 * **One-Click Hackathon Demo Shortcuts:** Includes instant **Quick Demo: Enter as Farmer** and **Quick Demo: Enter as Buyer** buttons for smooth live testing.
@@ -93,7 +94,8 @@ flowchart TD
 
 ### 2. Home Dashboard & Live Supply Board
 
-> **[ADD IMAGE HERE: Paste `Screenshot 2026-12-13 151511.png` — The Home Dashboard showing the green/amber hero banner, 4 impact cards, and "Available now by crop" table]**
+<img width="628" height="711" alt="Screenshot 2026-12-13 151511" src="https://github.com/user-attachments/assets/15af97b5-6f6b-460e-9270-88c50c64a0f4" />
+
 
 * **Mission Hero & Quick Actions:** Introduces the crop-waste-to-clean-fuel workflow with direct entry buttons for farmers and industrial buyers.
 * **Live Impact Counters:** Real-time cards displaying **Crop Waste Diverted (46.1 t)**, **$\text{CO}_2\text{e}$ & Black Carbon Smoke Prevented (58 t)**, **Coal / Fossil Fuel Replaced (28 t)**, and **Direct Extra Income for Farmers (Rs. 3,09,220)**.
@@ -103,7 +105,8 @@ flowchart TD
 
 ### 3. Farmer Portal — Sell Waste & AI Listing Tools
 
-> **[ADD IMAGE HERE: Paste `Screenshot 2026-12-13 151306.png` — The Farmer Portal showing the "Estimate from land area" calculator, listing form, and Rs. 8,120 payout preview]**
+<img width="860" height="713" alt="Screenshot 2026-12-13 151306" src="https://github.com/user-attachments/assets/2534ad7a-1adb-45f2-91f8-4edbb1ecf728" />
+
 
 * **AI "Snap-to-List" & Multilingual "Quick Chat":** Farmers can upload a photo of crop waste or type naturally in English, Devanagari Nepali (`०–९`), or Romanized Nepali (e.g., *"5 ropani dhan ko paral xa Chitwan ma"*) to auto-fill listing details in 30 seconds.
 * **Nepal Land-Area Yield Estimator:** Converts **Ropani**, **Bigha**, **Kattha**, and **Hectare** measurements across **Terai (lowland)** and **Hills** regions into estimated collectible residue weight (e.g., `10 kattha` in Terai $\rightarrow$ `~1,421 kg` of paddy straw).
@@ -113,7 +116,8 @@ flowchart TD
 
 ### 4. Buyer Marketplace — Source Biomass & Farmer Verification
 
-> **[ADD IMAGE HERE: Paste `Screenshot 2026-12-13 150823.png` — The Buyer Marketplace grid showing verified farmer cards, phone numbers, Rs./GJ heat costs, and "Book Pickup" buttons]**
+<img width="878" height="712" alt="Screenshot 2026-12-13 150823" src="https://github.com/user-attachments/assets/8c186584-a9e4-4109-b672-b074503d1c3d" />
+
 
 * **Energy-Cost & Proximity Discovery:** Displays each listing's asking price (`Rs./kg`), true heat cost (`Rs./GJ`), distance from the buyer's facility (`km`), and $\text{CO}_2\text{e}$ offset potential.
 * **Verified Farmer Profiles & Direct Contact:** Every card displays the farmer's direct Nepali contact number (`+977-98XXXXXXXX`), `✓ Verified farm` status, and a **View Farmer Profile** button.
@@ -123,7 +127,8 @@ flowchart TD
 
 ### 5. Climate Impact Dashboard
 
-> **[ADD IMAGE HERE: Paste `Screenshot 2026-12-13 151433.png` — The full Climate Impact page showing the red vs. green comparison bar chart, booked batches list, and custom volume simulator]**
+<img width="506" height="713" alt="Screenshot 2026-12-13 151433" src="https://github.com/user-attachments/assets/8011578c-9183-48fc-838f-6865d359ab97" />
+
 
 * **Open-Field Burning vs. KrishiCycle Conversion Chart:** Compares high emissions from open burning (red bars) against low conversion emissions (green bars) across recent transactions.
 * **Booked Batches & Sustainability Reports:** Lists every confirmed batch (`KC-2026-E04B6D`, etc.) with district details, tonnage diverted, $\text{CO}_2\text{e}$ avoided, and a **View Sustainability Report** button.
@@ -133,7 +138,7 @@ flowchart TD
 
 ### 6. AI Carbon Offset Certificate
 
-> **[ADD IMAGE HERE: Paste `Screenshot 2026-12-13 151338.jpg` — The "AI Carbon Offset Certificate" modal showing 10.35 t CO₂e avoided, Batch ID KC-2026-E04B6D, and the ESG summary]**
+<img width="884" height="713" alt="Screenshot 2026-12-13 151338" src="https://github.com/user-attachments/assets/9caf987e-1f67-4055-99d4-258c14adf31b" />
 
 * **Instant ESG & Sustainability Documentation:** Generated automatically when a buyer confirms a pickup, displaying the unique **Batch ID (`KC-YYYY-XXXXXX`)**, issuing company, participating farms and districts, estimated coal replaced (`t`), direct farmer payout (`Rs.`), and an AI-generated ESG impact summary aligned with **SDG 1, SDG 3, SDG 8, and SDG 13**.
 * **Export Ready:** Includes one-click **Print / Save as PDF** and **Download** actions for buyer sustainability records.
@@ -163,7 +168,8 @@ KrishiCycle was built for the **AI for Climate Change** hackathon to reduce fric
 
 ### Full-Stack Request Flow
 
-> **[ADD IMAGE HERE: Paste the generated Architecture & Climate Pathway Flowchart image (`KRISHICYCLE: FULL-STACK REQUEST FLOW & CLIMATE PATHWAY`) here]**
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/f0c9d164-2d57-40ac-8df2-910986a2152d" />
+
 
 ```mermaid
 flowchart TD
