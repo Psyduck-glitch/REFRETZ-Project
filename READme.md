@@ -243,3 +243,51 @@ KrishiCycle is a functional hackathon prototype built around **AI for Climate Ch
 2. Keep changes focused and document any API or SQLite schema updates.
 3. Run `npm test` before submitting a pull request.
 4. Include screenshots or reproduction steps for UI changes.
+
+AI Used in This Project
+
+KrishiCycle integrates artificial intelligence in two ways: intelligent product features built directly into the marketplace to eliminate rural supply-chain friction, and AI-assisted rapid engineering used during the hackathon build.
+
+1. AI Features Inside the Platform
+
+AI Capability
+
+Where It Lives
+
+How It Solves a Climate & Logistics Bottleneck
+
+AI "Snap-to-List" Computer Vision
+
+Farmer Portal (Sell Waste)
+
+Analyzes uploaded photos of post-harvest residue piles to classify crop residue type (e.g., rice straw, maize stalks, sugarcane bagasse), assess moisture/dryness grade (Grade A vs. Grade B), estimate collectible weight (kg), and suggest fair NPR pricing—with a built-in client-side color/pixel analysis fallback for offline demos.
+
+Multilingual NLP "Quick Chat" Parser
+
+Farmer Portal (Sell Waste)
+
+Parses unstructured text in English, Devanagari Nepali (including Devanagari numerals ०–९), and Romanized Nepali (e.g., "5 ropani dhan ko paral xa Chitwan ma"), extracting crop type, Nepal district, dryness state, and local land units (ropani, bigha, kattha) into structured listing fields.
+
+AI Smart Batch Bundler
+
+Buyer Marketplace (Source Biomass)
+
+Solves smallholder fragmentation by clustering 3 to 5 nearby small-farm listings ($\le 2,500\text{ kg}$ each) within the same district into an optimized 5-ton truckload pickup route, minimizing empty truck miles, transport fuel emissions, and per-ton logistics costs.
+
+Shortest-Path Route & Cost Optimizer
+
+Booking & Order Views
+
+Computes road-adjusted shortest paths between farm districts and industrial facilities using Haversine geospatial coordinates, outputting distance (km), driving hours, delivery cost (Rs.), and farmer net profit.
+
+AI ESG & Carbon Offset Summarizer
+
+Climate Impact & Certificates
+
+Synthesizes batch-level biomass tonnage, coal displacement equivalents, and IPCC emission factors into a human-readable ESG Impact Summary aligned with UN Sustainable Development Goals (SDG 1, SDG 3, SDG 8, SDG 13) on every generated certificate.
+
+2. AI Development Stack
+
+Claude & Gemini (Vibe-Coding & Architecture): Used to iteratively scaffold and refine the full-stack UI, Node.js REST API (server.js), SQLite persistence layer, geospatial route visualizations, and climate calculation models.
+
+Human-in-the-Loop Verification: Every AI-generated residue estimate, natural-language parse, and bundled route is surfaced to farmers and buyers for review and manual adjustment before a listing or pickup is confirmed.
